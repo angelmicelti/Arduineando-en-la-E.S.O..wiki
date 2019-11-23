@@ -1,10 +1,15 @@
 ## Teclados Analógicos
 
 Los teclados son muy necesarios en nuestros proyectos, dado que, muy habitualmente, necesitamos que reaccionen a sencillas pulsaciones del usuario.  
+
+
 Un teclado digital precisa de tres cables para su funcionamiento, además de la colocación de una resistencia para poder realizar un pull-up o un pull-down.  
+
+
 He descubierto unos teclados analógicos que permiten obtener, con una sola placa y tres cables, un número bastante elevado de pulsadores.  
-He realizado la [calibración de cada uno](CalibrandoPulsadores.md) y un sencillo programa de prueba.  
-Puedes echarles un vistazo a continuación
+
+
+He realizado la [calibración de cada uno](#Calibración-del-teclado) y un sencillo programa de prueba.  
 
 ## _Teclado analógico de 4 botones KC11B04_
 
