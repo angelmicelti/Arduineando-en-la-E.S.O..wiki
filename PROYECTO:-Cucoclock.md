@@ -22,7 +22,7 @@ La puesta en marcha se producirá de los siguientes modos:
 Resultado:
 ![CucoClock](cucoclock1.png)
 
-![CucoClock](at2.png)
+Para el control se ha utilizado un shield [Arduino Trainer 1.0](https://hispalisrobiotics.com/arduino-trainer-descripcion/). Puede descargarse un manual en [esta dirección](https://hispalisrobiotics.com/wp-content/uploads/2018/08/ArduinoTrainerv1.0.pdf).
 
 Vídeo explicado por el alumnado:
 
