@@ -1,1 +1,77 @@
-TO-DO
+# Introducción
+
+Habéis presentado un proyecto en la Semana de la Ciencia y la Tecnología consistente en el estudio del movimiento en un plano inclinado, indicando que las características del movimiento de la bola no dependía de su masa, sino de la aceleración de la gravedad y de la inclinación del plano.
+La ecuación del movimiento para una caída libre nos dice:
+ 
+Teniendo en cuenta que tanto el espacio recorrido inicialmente, como la velocidad inicial los vamos a tomar como cero, la ecuación nos quedaría:
+ 
+Teniendo en cuenta las características geométricas del plano inclinado, puede decirse que, en función de su ángulo de inclinación, α, la aceleración valdrá:
+ 
+Sustituyendo esto en la ecuación anterior, tendremos: 
+ 
+Y, si ahora despejamos el valor de “g”, tendremos: 
+ 
+Esta última ecuación nos está diciendo que si conocemos el espacio recorrido por la bola al caer, el tiempo que ha tardado en hacerlo y el ángulo de inclinación del plano, podremos estimar el valor de la aceleración de la gravedad, g.
+Pues bien, para conocer el tiempo de caída es para lo que vamos a diseñar nuestro montaje.
+COMPONENTES NECESARIOS PARA EL MONTAJE
+Sensor de Infrarrojos TCRT5000.
+Montaremos dos: uno en el inicio del recorrido, para disparar el contador de tiempo, y otro al final, para detenerlo.
+ 
+Podemos consultar su datasheet en este enlace.
+Podemos verlo en estado de reposo (1) o activo (2)
+
+ 		 
+Estado de reposo (1)		Estado de activación (2)
+
+Pantalla LCD
+Es el lugar donde mostraremos la información
+ 
+
+Arduino Uno
+La tarjeta controladora para la que escribiremos nuestro programas.
+
+ 
+
+ 
+
+CONEXIONADO DE LOS PINES DE ARDUINO
+PIN	OPERADOR
+2	D0 Sensor Infrarrojo Superior
+3	D0 Sensor Infrarrojo Inferior
+4	Botón pull-down
+6	LCD PIN4 (RS, Register Select)
+7	LCD PIN6 (Enable)
+8	LCD PIN14 = D7
+9	LCD PIN13 = D6
+10	LCD PIN12 = D5
+11	LCD PIN11 = D4
+13	LED indicador de estado de la medición de tiempo ON = midiendo
+
+
+PINOUT DEL LCD 1602C
+PIN LCD	FUNCIÓN	CONEXIÓN
+1	GND alimentación	GND
+2	Vcc alimentación	+5V
+3	Regulación contraste	Potenciómetro
+4	Register Select, RS	PIN 6
+5	Read/Write	GND
+6	ENABLE	PIN 7
+7	D0	
+8	D1	
+9	D2	
+10	D3	
+11	D4	PIN 11
+12	D5	PIN 10
+13	D6	PIN 9
+14	D7	PIN 8
+15	Vcc LED backlight	+5 V (con R = 220𝛺)
+16	GND LED backlight	GND
+
+ 
+
+SIMULACIÓN EN TINKERCAD.COM
+En este otro enlace podemos ver una simulación en TinkerCAD, en la que hemos sustituido los TCRT5000 por dos pulsadores del tipo pushbutton, dado que en TinkerCAD no encontramos a los sensores infrarrojos (se podría haber hecho un montaje similar con una barrera fotoeléctrica, por ejemplo).
+
+PROGRAMA EN ARDUINOBLOCKS
+Disponible en este enlace
+ 
