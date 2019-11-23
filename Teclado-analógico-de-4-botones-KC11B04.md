@@ -9,13 +9,11 @@ Un teclado digital precisa de tres cables para su funcionamiento, además de la 
 He descubierto unos teclados analógicos que permiten obtener, con una sola placa y tres cables, un número bastante elevado de pulsadores.  
 
 
-He realizado la [calibración del teclado](#Calibración-del-teclado) y un sencillo programa de prueba.  
-
 ## _Teclado analógico de 4 botones KC11B04_
 
 ![KC11BC04](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/tecladoKC11B04/KC11BC04.jpg)
 
-Este teclado posee cuatro botones, pero ofrece 7 salidas, dado que se pueden pulsar dos o tres teclas simultáneamente.
+Este teclado posee cuatro botones y ofrece 7 salidas, dado que se pueden pulsar dos o tres teclas simultáneamente.
 He encontrado el teclado en [este enlace](https://es.aliexpress.com/item/33057430287.html?spm=a2g0s.9042311.0.0.182f63c0vLlYX2).
 
 He realizado este montaje:
@@ -30,8 +28,6 @@ cuya programación puedes ver en Arduinoblocks, en [este enlace](http://www.ardu
 
 ## Calibración del teclado
 
-![KC11BC04](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/tecladoKC11B04/KC11BC04.jpg)
-
 En este teclado, [como se ha visto](#Teclado-analógico-de-4-botones-KC11B04), tenemos cuatro botones sobre la placa, y tres pines:
 - Vcc, alimentación.
 - GND, masa.
@@ -39,7 +35,7 @@ En este teclado, [como se ha visto](#Teclado-analógico-de-4-botones-KC11B04), t
 
 Realizamos el siguiente montaje:
 
-![KC11BC04Adquisicion](KC11BC04Adquisicion.jpg)
+![KC11BC04Adquisicion](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/tecladoKC11B04/KC11BC04Adquisicion.jpg)
 
 Y elaboramos un sencillo programa que nos envía a la consola serie la lectura del valor que tenemos en la entrada A0.
 Lo tenemos disponible en [este enlace](http://www.arduinoblocks.com/web/project/174238) (Arduinoblocks), o bien en el código de aquí abajo:
@@ -63,13 +59,13 @@ void loop()
 
 Realizamos diversas pulsaciones a los botones, y observamos que se obtienen diferentes valores en la consola serie:
 
-![LecturaKC11BC04](lecturaKC11BC04.gif)
+![LecturaKC11BC04](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/tecladoKC11B04/lecturaKC11BC04.gif)
 
 Esto va bien.  
 
 No obstante, vemos que al mantener una tecla pulsada (por ejemplo, la tecla K2) el valor que se obtiene en A0 no es un valor exacto, sino que oscila un poquito.  
 
-![oscilacionKC11B04](oscilacionKC11B04.gif)
+![oscilacionKC11B04](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/tecladoKC11B04/oscilacionKC11B04.gif)
 
 Esto nos lleva a pensar que no podremos hablar en nuestros programas de un **valor de A0**, sino de un **intervalo en el que se podrá encontrar A0**. Esto es fundamental para nuestros programas, porque si no lo tenemos en cuenta, podremos confundir una pulsación con una ausencia de la misma, o viceversa.
 
@@ -99,7 +95,7 @@ En esta tabla de doble entrada indicamos la pulsación simultánea de dos pulsad
 
 Fnalmente, para hacer la comprobación del funcionamiento, hacemos este sencillo montaje, con el LED RGB conectado directamente a los pines 11, 12, 13 y GND de Arduino.
 
-![KC11BC04LED](KC11BC04LED.jpg)
+![KC11BC04LED](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/tecladoKC11B04/KC11BC04LED.jpg)
 
 creamos un sencillo programa para hacer que un LED RGB muestre distintos colores en función de la tecla que se haya pulsado.  
 Tenemos este programa en [este enlace](http://www.arduinoblocks.com/web/project/174214) (Arduinoblocks) o en el siguiente código:
