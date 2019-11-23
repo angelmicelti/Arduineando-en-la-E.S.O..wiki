@@ -21,7 +21,7 @@ En este teclado, tenemos cinco botones sobre la placa, y ésta tiene también tr
 - Vcc, alimentación.
 - GND, masa.
 
-Vamos a proceder de una forma muy parecida al teclado anterior.  
+Vamos a proceder de una forma muy parecida al [teclado KC11BC04](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/Teclado-anal%C3%B3gico-de-4-botones-KC11B04).  
 
 Realizamos el siguiente montaje para la adquisición de datos a un archivo:
 
