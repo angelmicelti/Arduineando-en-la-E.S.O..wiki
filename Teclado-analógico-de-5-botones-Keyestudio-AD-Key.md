@@ -28,7 +28,7 @@ Realizamos el siguiente montaje para la adquisición de datos a un archivo:
 
 ![KeyestudioAdquisicion](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/KeyestudioAD/KeyestudioAdquisicion.jpg)
 
-Utilizamos [el mismo programa](http://www.arduinoblocks.com/web/project/174238) que con el teclado anterior para enviar los datos a la consola serie, y seguimos el mismo procedimiento para guardarlos en un archivo, poder analizarlos y subirlos a [esta hoja de cálculo](https://docs.google.com/spreadsheets/d/10xi-N_vE9RpEmJLrSJPZ8AfVkocjgYcwW_z636umT3Q/edit?usp=sharing) de Google Drive.
+Utilizamos [el mismo programa](http://www.arduinoblocks.com/web/project/174238) que con el teclado KC11BC04 para enviar los datos a la consola serie, y seguimos el mismo procedimiento descrito allí para guardarlos en un archivo, poder analizarlos y subirlos a [esta hoja de cálculo](https://docs.google.com/spreadsheets/d/10xi-N_vE9RpEmJLrSJPZ8AfVkocjgYcwW_z636umT3Q/edit?usp=sharing) de Google Drive.
 
 |            |   SW1   |   SW2   |   SW3   |   SW4   |   SW5   |
 |    :---:    |  :---:  |  :---:  |  :---:  |  :---:  |  :---:  |
