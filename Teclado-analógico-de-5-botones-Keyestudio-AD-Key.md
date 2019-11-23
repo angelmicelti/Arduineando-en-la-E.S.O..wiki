@@ -14,8 +14,6 @@ cuya programación puedes ver en Arduinoblocks, en [este enlace](http://www.ardu
 
 ### Calibración del teclado  
 
-## _Teclado analógico de 5 botones Keyestudio AD Key_
-
 ![KeyestudioADKey](KeyestudioADKey.jpg)
 
 En este teclado, tenemos cinco botones sobre la placa, y ésta tiene también tres pines:
