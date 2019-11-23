@@ -10,16 +10,17 @@ He realizado este montaje:
 
 cuya programación puedes ver en Arduinoblocks, en [este enlace](http://www.arduinoblocks.com/web/project/174563).
 
----
-
-### Calibración del teclado  
-
-![KeyestudioADKey](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/KeyestudioAD/KeyestudioADKey.jpg)
 
 En este teclado, tenemos cinco botones sobre la placa, y ésta tiene también tres pines:
 - OUT, que irá conectado a la entrada analógica
 - Vcc, alimentación.
 - GND, masa.
+
+
+---
+
+### Calibración del teclado  
+
 
 Vamos a proceder de una forma muy parecida al [teclado KC11BC04](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/Teclado-anal%C3%B3gico-de-4-botones-KC11B04).  
 
