@@ -9,7 +9,7 @@ Un teclado digital precisa de tres cables para su funcionamiento, además de la 
 He descubierto unos teclados analógicos que permiten obtener, con una sola placa y tres cables, un número bastante elevado de pulsadores.  
 
 
-He realizado la [calibración de cada uno](#Calibración-del-teclado) y un sencillo programa de prueba.  
+He realizado la [calibración del teclado](#Calibración-del-teclado) y un sencillo programa de prueba.  
 
 ## _Teclado analógico de 4 botones KC11B04_
 
