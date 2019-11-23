@@ -2,10 +2,10 @@
 
 ## Proyectos del alumnado. 
 
-### CucoClock
-### Plano inclinado con cronómetro
-### Brazo robótico primitivo
-### Parking 2019
+* ### CucoClock
+* ### Plano inclinado con cronómetro
+* ### Brazo robótico primitivo
+* ### Parking 2019
 
 ## Enreando
 
