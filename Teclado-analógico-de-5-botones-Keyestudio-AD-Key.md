@@ -1,4 +1,3 @@
-## _Teclado analógico de 5 botones Keyestudio AD Key_
 
 ![KeyestudioADKey](KeyestudioADKey.jpg)
 
