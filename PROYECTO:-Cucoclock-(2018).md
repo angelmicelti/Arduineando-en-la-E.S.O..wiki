@@ -27,6 +27,13 @@ Resultado:
 
 Para el control se ha utilizado un shield [Arduino Trainer 1.0](https://hispalisrobiotics.com/arduino-trainer-descripcion/). Puede descargarse un manual en [esta dirección](https://hispalisrobiotics.com/wp-content/uploads/2018/08/ArduinoTrainerv1.0.pdf).
 
+Se han ido desarrollando diversos programas, para ir logrando el aprendizaje sucesivo de los diferentes elementos necesarios:
+
+  - [CucoClock (1): funcionamiento automático](http://www.arduinoblocks.com/web/project/19864)
+  - [CucoClock (2): funcionamiento con botón](http://www.arduinoblocks.com/web/project/19871)
+  - [CucoClock (3): funcionamiento con botón](http://www.arduinoblocks.com/web/project/19877)
+  - [CucoClock (4): funcionamiento con botón](http://www.arduinoblocks.com/web/project/19879)
+
 Vídeo explicado por el alumnado:
 
 [![Haz clic para ir al vídeo](http://img.youtube.com/vi/IL7WGeqA7a0/0.jpg)](https://youtu.be/IL7WGeqA7a0 "Pulsa para ver el vídeo")
