@@ -13,14 +13,14 @@ He realizado la [calibración del teclado](#Calibración-del-teclado) y un senci
 
 ## _Teclado analógico de 4 botones KC11B04_
 
-![KC11BC04](KC11BC04.jpg)
+![KC11BC04](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/tecladoKC11B04/KC11BC04.jpg)
 
 Este teclado posee cuatro botones, pero ofrece 7 salidas, dado que se pueden pulsar dos o tres teclas simultáneamente.
 He encontrado el teclado en [este enlace](https://es.aliexpress.com/item/33057430287.html?spm=a2g0s.9042311.0.0.182f63c0vLlYX2).
 
 He realizado este montaje:
 
-![KC11BC04LED](KC11BC04LED.jpg)
+![KC11BC04LED](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/tecladoKC11B04/KC11BC04LED.jpg)
 
 cuya programación puedes ver en Arduinoblocks, en [este enlace](http://www.arduinoblocks.com/web/project/174214).
 
@@ -30,9 +30,9 @@ cuya programación puedes ver en Arduinoblocks, en [este enlace](http://www.ardu
 
 ## Calibración del teclado
 
-![KC11BC04](KC11BC04.jpg)
+![KC11BC04](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/tecladoKC11B04/KC11BC04.jpg)
 
-En este teclado, [como se ha visto](TecladoAnalogico.md), tenemos cuatro botones sobre la placa, y tres pines:
+En este teclado, [como se ha visto](#Teclado-analógico-de-4-botones-KC11B04), tenemos cuatro botones sobre la placa, y tres pines:
 - Vcc, alimentación.
 - GND, masa.
 - A0, que irá conectado a la entrada analógica.
