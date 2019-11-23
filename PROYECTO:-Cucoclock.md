@@ -1,5 +1,3 @@
-# **CucoClock**
-
 _**MATERIALES NECESARIOS**_
 - Dos diapasones
 - Dos ledes
