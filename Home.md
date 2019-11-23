@@ -9,6 +9,8 @@
 
 ## Enreando
 
-
+## Varios
+  * [El bus I2C](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/Bus-I2C)
+  * [El bus SPI](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/Bus-SPI)
 
 ## [Enlaces de interés](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/0.-Enlaces-de-inter%C3%A9s-sobre-Arduino)
