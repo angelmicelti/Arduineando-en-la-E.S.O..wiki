@@ -1,4 +1,4 @@
-# Teclados Analógicos
+## Teclados Analógicos
 
 Los teclados son muy necesarios en nuestros proyectos, dado que, muy habitualmente, necesitamos que reaccionen a sencillas pulsaciones del usuario.  
 Un teclado digital precisa de tres cables para su funcionamiento, además de la colocación de una resistencia para poder realizar un pull-up o un pull-down.  
@@ -23,4 +23,4 @@ cuya programación puedes ver en Arduinoblocks, en [este enlace](http://www.ardu
 
 
 
-## [Calibración de los pulsadores analógicos](CalibrandoPulsadores.md)
+## Calibración del teclado
