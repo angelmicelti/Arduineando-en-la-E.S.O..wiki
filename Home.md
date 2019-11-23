@@ -4,7 +4,7 @@
 
 * ### [CucoClock](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/PROYECTO:-Cucoclock-(2018))
 * ### [Plano inclinado con cronómetro](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/PROYECTO:-plano-inclinado-con-cron%C3%B3metro-(2018))
-* ### Brazo robótico primitivo
+* ### [Pinza robótica primitiva](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/PROYECTO:-pinza-rob%C3%B3tica-(2019))
 * ### Parking 2019
 
 ## Enreando
