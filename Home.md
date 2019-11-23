@@ -2,7 +2,7 @@
 
 ## Proyectos del alumnado. 
 
-* ### CucoClock
+* ### [CucoClock](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/PROYECTO:-Cucoclock-(2018))
 * ### Plano inclinado con cronómetro
 * ### Brazo robótico primitivo
 * ### Parking 2019
