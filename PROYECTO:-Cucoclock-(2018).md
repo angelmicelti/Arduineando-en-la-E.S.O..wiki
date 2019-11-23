@@ -31,8 +31,8 @@ Se han ido desarrollando diversos programas, para ir logrando el aprendizaje suc
 
   - [CucoClock (1): funcionamiento automático](http://www.arduinoblocks.com/web/project/19864)
   - [CucoClock (2): funcionamiento con botón](http://www.arduinoblocks.com/web/project/19871)
-  - [CucoClock (3): funcionamiento con botón](http://www.arduinoblocks.com/web/project/19877)
-  - [CucoClock (4): funcionamiento con botón](http://www.arduinoblocks.com/web/project/19879)
+  - [CucoClock (3): funcionamiento del sensor de ultrasonidos](http://www.arduinoblocks.com/web/project/19877)
+  - [CucoClock (4): funcionamiento completo](http://www.arduinoblocks.com/web/project/19879)
 
 Vídeo explicado por el alumnado:
 
