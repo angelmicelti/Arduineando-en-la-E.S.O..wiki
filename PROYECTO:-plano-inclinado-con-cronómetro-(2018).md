@@ -32,7 +32,7 @@ La tarjeta controladora para la que escribiremos nuestro programas.
 
  
 
-| CONEXIONADO DE LOS PINES DE ARDUINO    |
+CONEXIONADO DE LOS PINES DE ARDUINO
 | PIN   |   OPERADOR    |
 | :---: |  :---:  |
 | 2    | D0 Sensor Infrarrojo Superior | 
@@ -71,6 +71,8 @@ PINOUT DEL LCD 1602C
 
 # SIMULACIÓN EN TINKERCAD.COM
 En este otro enlace podemos ver una simulación en TinkerCAD, en la que hemos sustituido los TCRT5000 por dos pulsadores del tipo pushbutton, dado que en TinkerCAD no encontramos a los sensores infrarrojos (se podría haber hecho un montaje similar con una barrera fotoeléctrica, por ejemplo).
+
+![Montaje](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/montaje.png "Montaje en TinkerCAD)
 
 PROGRAMA EN ARDUINOBLOCKS
 Disponible en este enlace
