@@ -60,24 +60,32 @@ Pues bien, para conocer el tiempo de caída es para lo que vamos a diseñar nues
 
 # Componentes necesarios para el montaje  
 
-## Sensor de Infrarrojos TCRT5000.
+## Sensor de Infrarrojos TCRT5000
+
+
 Montaremos dos: uno en el inicio del recorrido, para disparar el contador de tiempo, y otro al final, para detenerlo.
  
-Podemos consultar su datasheet en este enlace. Podemos verlo en estado de reposo (1) o activo (2)
+Podemos consultar su datasheet en [este enlace](https://www.vishay.com/docs/83760/tcrt5000.pdf). Podemos verlo en estado de reposo (1) o activo (2)
+
+| ESTADO DE REPOSO |   ESTADO ACTIVO    |
+| :---: |  :---:  |
+| ![Sensor OFF](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/sensorOFF.png) | ![Sensor ON](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/sensorON.png) | 
 
  		 
-Estado de reposo (1)		Estado de activación (2)
 
 Pantalla LCD
-Es el lugar donde mostraremos la información
- 
+Es el componente que utilizaremos para mostrar la información
+![Sensor OFF](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/LCD.png) 
 
 Arduino Uno
 La tarjeta controladora para la que escribiremos nuestro programas.
 
  
 
-CONEXIONADO DE LOS PINES DE ARDUINO
+CONEXIONADO DE LOS PINES DE ARDUINO  
+
+
+
 | PIN   |   OPERADOR    |
 | :---: |  :---:  |
 | 2    | D0 Sensor Infrarrojo Superior | 
