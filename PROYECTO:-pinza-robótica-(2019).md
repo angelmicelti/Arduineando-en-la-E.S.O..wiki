@@ -11,12 +11,12 @@ Le propuse a Ricardo seguir esta hoja de ruta:
 y en pocos días teníamos el código disponible y la pinza funcionando.
 
 ## Cableado del montaje
-![Pinza robótica con 3 grados de libertad](Pinza2019_bb.png)
+![Pinza robótica con 3 grados de libertad](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/pinza2019/Pinza2019_bb.png)
 
 
 ## Código ArduinoBlocks
 
-![Código en Arduinoblocks para la pinza robótica](Pinza2019AB.png)
+![Código en Arduinoblocks para la pinza robótica](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/pinza2019/Pinza2019AB.png)
 
 
 Podemos ver el código en el [siguiente enlace](http://www.arduinoblocks.com/web/project/154075).
