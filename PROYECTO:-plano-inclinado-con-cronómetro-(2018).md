@@ -1,11 +1,11 @@
 # _*Contenido*_
 * [Introducción](#Introducción)
-* [Componentes necesarios para el montaje*(#Componentes-necesarios-para-el-montaje)
+* [Componentes necesarios para el montaje](#Componentes-necesarios-para-el-montaje)
   - [Sensor infrarrojo TCRT5000](#Sensor-infrarrojo-TCRT5000)
   - [Pantalla LCD](#Pantalla-LCD)
   - [Arduino UNO](#Arduino-UNO)
 * [Simulación en TinkerCAD](#Simulación-en-TinkerCAD)
-* [Programación](#Programación]
+* [Programación](#Programación)
   - [Arduinoblocks](#Arduinoblocks)
   - [Código Arduino](#Código-Arduino)
 
