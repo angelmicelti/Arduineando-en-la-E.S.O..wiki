@@ -1,3 +1,5 @@
+---
+---
 # _*Contenido*_
 * [Introducción](#Introducción)
 * [Componentes necesarios para el montaje](#Componentes-necesarios-para-el-montaje)
