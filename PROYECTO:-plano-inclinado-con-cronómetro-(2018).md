@@ -73,17 +73,16 @@ Podemos consultar su datasheet en [este enlace](https://www.vishay.com/docs/8376
 
  		 
 
-Pantalla LCD
-Es el componente que utilizaremos para mostrar la información
+## Pantalla LCD  
+
+Es el componente que utilizaremos para mostrar la información  
 ![Sensor OFF](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/LCD.png) 
 
-Arduino Uno
+## Arduino Uno
 La tarjeta controladora para la que escribiremos nuestro programas.
 
- 
 
 CONEXIONADO DE LOS PINES DE ARDUINO  
-
 
 
 | PIN   |   OPERADOR    |
@@ -122,11 +121,12 @@ PINOUT DEL LCD 1602C
 
  
 
-# SIMULACIÓN EN TINKERCAD.COM
-En este otro enlace podemos ver una simulación en TinkerCAD, en la que hemos sustituido los TCRT5000 por dos pulsadores del tipo pushbutton, dado que en TinkerCAD no encontramos a los sensores infrarrojos (se podría haber hecho un montaje similar con una barrera fotoeléctrica, por ejemplo).
+## Simulación en TinkerCAD  
+
+En [este otro enlace](https://www.tinkercad.com/things/2kSddm7fYfg) podemos ver una simulación en TinkerCAD del montaje, en la que hemos sustituido los TCRT5000 por dos pulsadores del tipo pushbutton, dado que en TinkerCAD no encontramos a los sensores infrarrojos (se podría haber hecho un montaje similar con una barrera fotoeléctrica, por ejemplo).
 
 ![Montaje](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/montaje.png "Montaje en TinkerCAD")
 
 PROGRAMA EN ARDUINOBLOCKS
-Disponible en este enlace
+Disponible en [este enlace](http://www.arduinoblocks.com/web/project/28862)
  
