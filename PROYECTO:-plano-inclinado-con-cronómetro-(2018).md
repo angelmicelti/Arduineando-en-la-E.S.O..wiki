@@ -32,7 +32,8 @@ La tarjeta controladora para la que escribiremos nuestro programas.
 
  CONEXIONADO DE LOS PINES DE ARDUINO
 
-
+| PIN   |   OPERADOR    |
+| :---: |  :---:  |
 | PIN   |   OPERADOR    |
 | :---: |  :---:  |
 | 2    | D0 Sensor Infrarrojo Superior | 
