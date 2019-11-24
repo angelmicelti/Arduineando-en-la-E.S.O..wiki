@@ -46,31 +46,30 @@ La tarjeta controladora para la que escribiremos nuestro programas.
 | 11   | LCD PIN11 = D4| 
 | 13   | LED indicador de estado de la medición de tiempo ON = midiendo| 
 
-
-
-
 PINOUT DEL LCD 1602C
-PIN LCD	FUNCIÓN	CONEXIÓN
-1	GND alimentación	GND
-2	Vcc alimentación	+5V
-3	Regulación contraste	Potenciómetro
-4	Register Select, RS	PIN 6
-5	Read/Write	GND
-6	ENABLE	PIN 7
-7	D0	
-8	D1	
-9	D2	
-10	D3	
-11	D4	PIN 11
-12	D5	PIN 10
-13	D6	PIN 9
-14	D7	PIN 8
-15	Vcc LED backlight	+5 V (con R = 220𝛺)
-16	GND LED backlight	GND
+
+| PIN LCD |   FUNCIÓN  | CONEXIÓN |
+| :---: |  :---:  | :---:  |
+| 1    | GND alimentación | GND |
+| 2    | Vcc alimentación | +5V |
+| 3    | Regulación contraste  | Potenciómetro |
+| 4    | Register Select, RS   | PIN 6 |
+| 5    |  Read/Write  | GND  |
+| 6    | ENABLE   | PIN 7 |
+| 7    | D0   |  |
+| 8   |  D1   |  |
+| 9   | D2   |  |
+| 10   | D3  |  |
+| 11   | D4  | PIN 11 |
+| 12   | D5  | PIN 10 |
+| 13   | D6  | PIN 9 |
+| 14   | D7  | PIN 8 |
+| 15   | Vcc LED backlight  | +5 V (con R = 220𝛺)  |
+| 16   | GND LED backlight  | GND |
 
  
 
-SIMULACIÓN EN TINKERCAD.COM
+# SIMULACIÓN EN TINKERCAD.COM
 En este otro enlace podemos ver una simulación en TinkerCAD, en la que hemos sustituido los TCRT5000 por dos pulsadores del tipo pushbutton, dado que en TinkerCAD no encontramos a los sensores infrarrojos (se podría haber hecho un montaje similar con una barrera fotoeléctrica, por ejemplo).
 
 PROGRAMA EN ARDUINOBLOCKS
