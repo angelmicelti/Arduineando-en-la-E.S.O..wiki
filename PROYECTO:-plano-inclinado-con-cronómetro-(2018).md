@@ -8,7 +8,10 @@
 * [Programación](#Programación)
   - [Arduinoblocks](#Arduinoblocks)
   - [Código Arduino](#Código-Arduino)
-
+* [Análisis de los resultados](#Análisis-de-los-resultados)
+* [Futuras mejoras (TO-DO)](#Futuras-mejoras-TO-DO)
+---
+---
 
 # Introducción
 
@@ -213,3 +216,13 @@ void loop()
 	
 		
 ~~~
+
+## Análisis de los resultados
+
+Hemos hecho varias simulaciones en el taller, cambiando el ángulo del plano, y hemos recogido los resultados obtenidos en el cálculo de “g” en una hoja de cálculo de Google, que puedes ver en [este enlace](https://docs.google.com/spreadsheets/d/1a_K5dn2oWi4HlMN_HgPRX2sAh0X7Iiao06RbShcX1Ik/edit?usp=sharing).
+
+Observamos que el resultado obtenido empeora para ángulos grandes.
+
+
+## Futuras mejoras (TO-DO)
+Buscar una explicación a lo que se ha citado en el apartado anterior.
