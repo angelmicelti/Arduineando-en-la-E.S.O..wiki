@@ -1,10 +1,7 @@
----
----
 # Contenido
 * [Teclados analógicos](#Teclados-analógicos)
 * [Teclado analógico de 4 botones KC11B04](#Teclado-analógico-de-4-botones-KC11B04)
 * [Calibración del teclado](#Calibración-del-teclado)  
----
 ---
 
 
