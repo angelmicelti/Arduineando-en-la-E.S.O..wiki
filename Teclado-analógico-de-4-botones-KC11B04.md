@@ -1,4 +1,14 @@
-## Teclados Analógicos
+---
+---
+# Contenido
+* [Teclados analógicos](#Teclados-analógicos)
+* [Teclado analógico de 4 botones KC11B04](#Teclado-analógico-de-4-botones-KC11B04)
+* [Calibración del teclado](#Calibración-del-teclado)  
+---
+---
+
+
+## Teclados analógicos
 
 Los teclados son muy necesarios en nuestros proyectos, dado que, muy habitualmente, necesitamos que reaccionen a sencillas pulsaciones del usuario.  
 
@@ -9,7 +19,7 @@ Un teclado digital precisa de tres cables para su funcionamiento, además de la 
 He descubierto unos teclados analógicos que permiten obtener, con una sola placa y tres cables, un número bastante elevado de pulsadores.  
 
 
-## _Teclado analógico de 4 botones KC11B04_
+## Teclado analógico de 4 botones KC11B04
 
 ![KC11BC04](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/tecladoKC11B04/KC11BC04.jpg)
 
