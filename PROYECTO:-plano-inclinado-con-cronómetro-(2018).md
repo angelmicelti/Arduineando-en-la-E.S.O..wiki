@@ -1,7 +1,11 @@
 # Introducción
 
 Habéis presentado un proyecto en la Semana de la Ciencia y la Tecnología consistente en el estudio del movimiento en un plano inclinado, indicando que las características del movimiento de la bola no dependía de su masa, sino de la aceleración de la gravedad y de la inclinación del plano.
-La ecuación del movimiento para una caída libre nos dice:
+La ecuación del movimiento para una caída libre nos dice:  
+
+![f1](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/f1.png)  
+
+
  
 Teniendo en cuenta que tanto el espacio recorrido inicialmente, como la velocidad inicial los vamos a tomar como cero, la ecuación nos quedaría:
  
