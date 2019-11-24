@@ -81,8 +81,8 @@ Podemos consultar su datasheet en [este enlace](https://www.vishay.com/docs/8376
 
 | ESTADO DE REPOSO |   ESTADO ACTIVO    |
 | :---: |  :---:  |
-| ![Sensor OFF](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/tcrt5000ON.png) | ![Sensor ON](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/tcrt5000OFF.png) | 
-
+| ![Sensor OFF](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/tcrt5000OFF.png) | ![Sensor ON](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/tcrt5000ON.png) | 
+| (1) |  (2)  |
  		 
 
 ## Pantalla LCD  
