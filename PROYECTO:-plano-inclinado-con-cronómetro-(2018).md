@@ -81,7 +81,7 @@ Podemos consultar su datasheet en [este enlace](https://www.vishay.com/docs/8376
 
 | ESTADO DE REPOSO |   ESTADO ACTIVO    |
 | :---: |  :---:  |
-| ![Sensor OFF](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/sensorOFF.png) | ![Sensor ON](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/sensorON.png) | 
+| ![Sensor OFF](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/TCRT5000ON.png) | ![Sensor ON](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/TCRT5000OFF.png) | 
 
  		 
 
