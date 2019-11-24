@@ -145,7 +145,7 @@ Disponible en [este enlace](http://www.arduinoblocks.com/web/project/28862)
 
 ### Código Arduino
  
-~~~
+~~~cpp
 
 #include <LiquidCrystal.h>
 
