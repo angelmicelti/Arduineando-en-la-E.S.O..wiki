@@ -145,3 +145,71 @@ Disponible en [este enlace](http://www.arduinoblocks.com/web/project/28862)
 
 ### Código Arduino
  
+~~~
+
+#include <LiquidCrystal.h>
+
+double tiempo1;
+double tiempo2;
+double tiempo3;
+double Marcha;
+double tiempo4;
+double TiempoCaida;
+
+LiquidCrystal lcd(6,7,11,10,9,8);
+
+void setup()
+{
+  lcd.begin(16, 2);
+
+pinMode(2, INPUT);
+pinMode(13, OUTPUT);
+pinMode(3, INPUT);
+  tiempo1 = 0;
+  tiempo2 = 0;
+  tiempo3 = 0;
+  tiempo4 = 0;
+  TiempoCaida = 0;
+  Marcha = 0;
+
+}
+
+
+void loop()
+{
+
+    if ((!digitalRead(2))) {
+      lcd.clear();
+      Marcha = 1;
+      digitalWrite(13, HIGH);
+      tiempo2 = millis();
+      while (!((Marcha == 0))) {
+        tiempo4 = millis();
+        lcd.setCursor(0, 0);
+        lcd.print(String("Contando: "));
+        lcd.setCursor(10, 0);
+        lcd.print(((((tiempo4 - tiempo2)) / 1000)));
+        lcd.setCursor(15, 0);
+        lcd.print(String("s"));
+        if ((!digitalRead(3))) {
+          Marcha = 0;
+
+        }
+      }
+      tiempo3 = millis();
+      TiempoCaida = (tiempo3 - tiempo2);
+      lcd.setCursor(0, 0);
+      lcd.print(String("Tiempo de caida: "));
+      lcd.setCursor(1, 1);
+      lcd.print(((TiempoCaida / 1000)));
+      lcd.setCursor(7, 1);
+      lcd.print(String("segundos"));
+      digitalWrite(13, LOW);
+
+    }
+    digitalWrite(13, LOW);
+
+}
+	
+		
+~~~
