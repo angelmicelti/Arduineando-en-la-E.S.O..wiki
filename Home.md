@@ -1,4 +1,5 @@
 # **Arduineando en la E.S.O.**  
+![Arduino en la E.S.O.](https://i.blogs.es/71bd8f/650_1200/450_1000.jpg)
 
 ## Proyectos del alumnado 
 
