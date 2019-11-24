@@ -7,13 +7,28 @@ La ecuación del movimiento para una caída libre nos dice:
 
 
  
-Teniendo en cuenta que tanto el espacio recorrido inicialmente, como la velocidad inicial los vamos a tomar como cero, la ecuación nos quedaría:
+Teniendo en cuenta que tanto el espacio recorrido inicialmente, como la velocidad inicial los vamos a tomar como cero, la ecuación nos quedaría:  
+
+![f2](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/f2.png)  
+
+
  
-Teniendo en cuenta las características geométricas del plano inclinado, puede decirse que, en función de su ángulo de inclinación, α, la aceleración valdrá:
+Teniendo en cuenta las características geométricas del plano inclinado, puede decirse que, en función de su ángulo de inclinación, α, la aceleración valdrá:  
+
+![f3](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/f3.png)  
+
  
-Sustituyendo esto en la ecuación anterior, tendremos: 
+Sustituyendo esto en la ecuación anterior, tendremos:  
+
+![f4](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/f4.png)  
  
-Y, si ahora despejamos el valor de “g”, tendremos: 
+ 
+Y, si ahora despejamos el valor de “g”, tendremos:  
+
+![f5](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/f5.png)  
+
+
+
  
 Esta última ecuación nos está diciendo que si conocemos el espacio recorrido por la bola al caer, el tiempo que ha tardado en hacerlo y el ángulo de inclinación del plano, podremos estimar el valor de la aceleración de la gravedad, g.
 Pues bien, para conocer el tiempo de caída es para lo que vamos a diseñar nuestro montaje.
