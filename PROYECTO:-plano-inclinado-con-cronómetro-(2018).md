@@ -30,10 +30,9 @@ Es el lugar donde mostraremos la información
 Arduino Uno
 La tarjeta controladora para la que escribiremos nuestro programas.
 
- CONEXIONADO DE LOS PINES DE ARDUINO
+ 
 
-| PIN   |   OPERADOR    |
-| :---: |  :---:  |
+| CONEXIONADO DE LOS PINES DE ARDUINO    |
 | PIN   |   OPERADOR    |
 | :---: |  :---:  |
 | 2    | D0 Sensor Infrarrojo Superior | 
