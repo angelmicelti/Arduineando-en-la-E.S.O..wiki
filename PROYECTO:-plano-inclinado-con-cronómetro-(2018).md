@@ -30,22 +30,23 @@ Es el lugar donde mostraremos la información
 Arduino Uno
 La tarjeta controladora para la que escribiremos nuestro programas.
 
- 
+ CONEXIONADO DE LOS PINES DE ARDUINO
 
- 
 
-CONEXIONADO DE LOS PINES DE ARDUINO
-PIN	OPERADOR
-2	D0 Sensor Infrarrojo Superior
-3	D0 Sensor Infrarrojo Inferior
-4	Botón pull-down
-6	LCD PIN4 (RS, Register Select)
-7	LCD PIN6 (Enable)
-8	LCD PIN14 = D7
-9	LCD PIN13 = D6
-10	LCD PIN12 = D5
-11	LCD PIN11 = D4
-13	LED indicador de estado de la medición de tiempo ON = midiendo
+| PIN   |   OPERADOR    |
+| :---: |  :---:  |
+| 2    | D0 Sensor Infrarrojo Superior | 
+| 3    | D0 Sensor Infrarrojo Inferior | 
+| 4    | Botón pull-down               | 
+| 6    | LCD PIN4 (RS, Register Select)| 
+| 7    | LCD PIN6 (Enable)| 
+| 8    | LCD PIN14 = D7| 
+| 9    | LCD PIN13 = D6| 
+| 10   | LCD PIN12 = D5| 
+| 11   | LCD PIN11 = D4| 
+| 13   | LED indicador de estado de la medición de tiempo ON = midiendo| 
+
+
 
 
 PINOUT DEL LCD 1602C
