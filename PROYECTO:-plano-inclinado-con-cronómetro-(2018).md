@@ -3,41 +3,67 @@
 Habéis presentado un proyecto en la Semana de la Ciencia y la Tecnología consistente en el estudio del movimiento en un plano inclinado, indicando que las características del movimiento de la bola no dependía de su masa, sino de la aceleración de la gravedad y de la inclinación del plano.
 La ecuación del movimiento para una caída libre nos dice:  
 
-<p style="text-align: center">  ![f1](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/f1.png)  </p>  
+<p align="center">
+
+<img src="https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/f1.png" title="Expresión (1)">
+<div align="center">Expresión (1)</div>
+
+</p>  
 
 
  
 Teniendo en cuenta que tanto el espacio recorrido inicialmente, como la velocidad inicial los vamos a tomar como cero, la ecuación nos quedaría:  
 
-![f2](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/f2.png)  
+
+<p align="center">
+
+<img src="https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/f2.png" title="(Expresión 2)">
+<div align="center">Expresión (2)</div>
+
+</p>  
 
 
  
 Teniendo en cuenta las características geométricas del plano inclinado, puede decirse que, en función de su ángulo de inclinación, α, la aceleración valdrá:  
 
-![f3](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/f3.png)  
 
- 
+<p align="center">
+
+<img src="https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/f3.png" title="(Expresión 3)">
+<div align="center">Expresión (3)</div>
+
+</p>  
+
 Sustituyendo esto en la ecuación anterior, tendremos:  
 
-![f4](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/f4.png)  
- 
+<p align="center">
+
+<img src="https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/f4.png" title="(Expresión 4)">
+<div align="center">Expresión (4)</div>
+
+</p>  
  
 Y, si ahora despejamos el valor de “g”, tendremos:  
 
-![f5](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/f5.png)  
+<p align="center">
+
+<img src="https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/f5.png" title="(Expresión 5)">
+<div align="center">Expresión (5)</div>
+
+</p>  
 
 
 
- 
-Esta última ecuación nos está diciendo que si conocemos el espacio recorrido por la bola al caer, el tiempo que ha tardado en hacerlo y el ángulo de inclinación del plano, podremos estimar el valor de la aceleración de la gravedad, g.
-Pues bien, para conocer el tiempo de caída es para lo que vamos a diseñar nuestro montaje.
-COMPONENTES NECESARIOS PARA EL MONTAJE
-Sensor de Infrarrojos TCRT5000.
+Esta última expresión nos está diciendo que si conocemos el _espacio recorrido_ por la bola al caer, el _tiempo_ que ha tardado en hacerlo y el _ángulo de inclinación_ del plano, podremos estimar el valor de la aceleración de la gravedad, g.
+Pues bien, para conocer el tiempo de caída es para lo que vamos a diseñar nuestro montaje.  
+
+
+# Componentes necesarios para el montaje  
+
+## Sensor de Infrarrojos TCRT5000.
 Montaremos dos: uno en el inicio del recorrido, para disparar el contador de tiempo, y otro al final, para detenerlo.
  
-Podemos consultar su datasheet en este enlace.
-Podemos verlo en estado de reposo (1) o activo (2)
+Podemos consultar su datasheet en este enlace. Podemos verlo en estado de reposo (1) o activo (2)
 
  		 
 Estado de reposo (1)		Estado de activación (2)
