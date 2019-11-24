@@ -1,9 +1,7 @@
-# Maqueta de Parking
-
 Para la ExpoVilladiego de 2019, a los alumnos _**Diego Castilla, Alejandro Muñoz y Javier Muñoz**_ se les ocurrió la posibilidad de implementar la maqueta de un parking en la que introdujeran algunos **sensores** y **actuadores**.
 
 Pensando, pensando, llegamos a la siguiente maqueta:
-![Foto](Parking01.png)
+![Foto](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/Parking01.png)
 
 
 ## Funcionamiento:
@@ -24,19 +22,19 @@ Podemos ver todo esto en el siguiente vídeo:
 ---
 - **Pulsador táctil capacitivo**: lo colocamos a la entrada del parking, para provocar la apertura de la barrera.
 
-![Sensor táctil capacitivo](PulsadorTactil.png)
+![Sensor táctil capacitivo](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/PulsadorTactil.png)
 
 ---
 
 - **Sensores infrarrojos (IR) TCRT5000**: colocamos un sensor en el suelo de cada una de las plazas del parking, para detectar (por reflexión) la presencia o no de un vehículo en la plaza.
 
-![Sensor de IR TCRT5000](TCRT5000.png)
+![Sensor de IR TCRT5000](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/TCRT5000.png)
 
 ---
 
 - **Fotorresistencia LDR**: la colocaremos en serie con una resistencia 10K
 
-![Resistencia LDR](LDR.png)
+![Resistencia LDR](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/LDR.png)
 
 ---
 
@@ -44,13 +42,13 @@ Podemos ver todo esto en el siguiente vídeo:
 
 - **Servomotor tipo SG90**: moverá la barrera.
 
-![Microservo SG90](SG90.png)
+![Microservo SG90](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/SG90.png)
 
 ---
 
 - **Ledes RG**: nos indicarán la presencia de un coche en la plaza, iluminándose de color rojo, o la ausencia del mismo (iluminándose) en color verde. Hemos escogido éstos porque estaban disponibles en el aula y, aunque teníamos también ledes RGB, no teníamos necesidad de usar el canal B.
 
-![LED RG](LEDRG.png)
+![LED RG](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/LEDRG.png)
 
 ---
 
@@ -81,19 +79,19 @@ Entonces pensamos que sería mucho más seguro encender o apagar el láser con u
 7. Conectamos a la pila cada uno de los cable, respetando la polaridad indicada.
 8. Fijamos con cinta aislante el pulsador del puntero en la posición de encendido y... voilá, el puntero ya se puede controlar con un interruptor.
 
-![Barrera láser con puntero y LDR](Laser.png)
-![Circuito de control del láser](LaserControl.png)
+![Barrera láser con puntero y LDR](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/Laser.png)
+![Circuito de control del láser](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/LaserControl.png)
 
 ## Cableado del montaje
-![Cableado del montaje](Parking2019_bb.png)
+![Cableado del montaje](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/Parking2019_bb.png)
 
 ## Código en ArduinoBlocks
 
-![Código en ArduinoBlocks](Parking2019AB.png)
+![Código en ArduinoBlocks](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/Parking2019AB.png)
 
 ## Código Arduino
 
-~~~
+~~~cpp
 #include <Servo.h>
     boolean b_Barrera;
     Servo servo_5;
