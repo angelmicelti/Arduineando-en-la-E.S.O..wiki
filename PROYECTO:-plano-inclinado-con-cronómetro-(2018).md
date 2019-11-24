@@ -97,7 +97,7 @@ Es el componente que utilizaremos para mostrar la información
 La tarjeta controladora para la que escribiremos nuestro programas.
 
 
-CONEXIONADO DE LOS PINES DE ARDUINO  
+*CONEXIONADO DE LOS PINES DE ARDUINO*  
 
 
 | PIN   |   OPERADOR    |
@@ -113,7 +113,7 @@ CONEXIONADO DE LOS PINES DE ARDUINO
 | 11   | LCD PIN11 = D4| 
 | 13   | LED indicador de estado de la medición de tiempo ON = midiendo| 
 
-PINOUT DEL LCD 1602C
+*PINOUT DEL LCD 1602C*
 
 | PIN LCD |   FUNCIÓN  | CONEXIÓN |
 | :---: |  :---:  | :---:  |
@@ -144,7 +144,11 @@ En [este otro enlace](https://www.tinkercad.com/things/2kSddm7fYfg) podemos ver 
 
 ## Programación
 ### Programación en Arduinoblocks
-Disponible en [este enlace](http://www.arduinoblocks.com/web/project/28862)  
+
+Hemos desarrollado este programa en Arduinoblocks:  
+![Programa en Arduinoblocks](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/Cron%C3%B3metroAB.png)
+
+que está disponible en [este enlace](http://www.arduinoblocks.com/web/project/28862)  
 
 ### Código Arduino
  
