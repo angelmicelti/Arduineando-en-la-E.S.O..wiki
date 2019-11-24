@@ -1,3 +1,15 @@
+# _*Contenido*_
+* [Introducción](#Introducción)
+* [Componentes necesarios para el montaje*(#Componentes-necesarios-para-el-montaje)
+  - [Sensor infrarrojo TCRT5000](#Sensor-infrarrojo-TCRT5000)
+  - [Pantalla LCD](#Pantalla-LCD)
+  - [Arduino UNO](#Arduino-UNO)
+* [Simulación en TinkerCAD](#Simulación-en-TinkerCAD)
+* [Programación](#Programación]
+  - [Arduinoblocks](#Arduinoblocks)
+  - [Código Arduino](#Código-Arduino)
+
+
 # Introducción
 
 Habéis presentado un proyecto en la Semana de la Ciencia y la Tecnología consistente en el estudio del movimiento en un plano inclinado, indicando que las características del movimiento de la bola no dependía de su masa, sino de la aceleración de la gravedad y de la inclinación del plano.
@@ -127,6 +139,9 @@ En [este otro enlace](https://www.tinkercad.com/things/2kSddm7fYfg) podemos ver 
 
 ![Montaje](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/montaje.png "Montaje en TinkerCAD")
 
-PROGRAMA EN ARDUINOBLOCKS
-Disponible en [este enlace](http://www.arduinoblocks.com/web/project/28862)
+## Programación
+### Programación en Arduinoblocks
+Disponible en [este enlace](http://www.arduinoblocks.com/web/project/28862)  
+
+### Código Arduino
  
