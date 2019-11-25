@@ -2,6 +2,7 @@
 * [Teclados analógicos](#Teclados-analógicos)
 * [Teclado analógico Keyestudio AD Key](#Teclado-analógico-Keyestudio-AD-Key)
 * [Calibración del teclado](#Calibración-del-teclado)
+* [Video de funcionamiento](#Vídeo-de-funcionamiento)
 ---
 ---
 
@@ -114,6 +115,7 @@ void loop()
     delay(50);
 }
 ~~~
+## Video de funcionamiento. 
 
 Finalmente, podemos ver el vídeo de funcionamiento:  
 
