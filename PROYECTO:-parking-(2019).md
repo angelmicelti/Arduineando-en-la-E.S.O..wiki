@@ -1,10 +1,16 @@
+# [Contenido](#Contenido)
+* [Introducción](#Introducción)
+* [Funcionamiento](#Funcionamiento)
+---
+## [Introducción](#Contenido)  
+
 Para la ExpoVilladiego de 2019, a los alumnos _**Diego Castilla, Alejandro Muñoz y Javier Muñoz**_ se les ocurrió la posibilidad de implementar la maqueta de un parking en la que introdujeran algunos **sensores** y **actuadores**.
 
 Pensando, pensando, llegamos a la siguiente maqueta:
 ![Foto](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/Parking01.png)
 
 
-## Funcionamiento:
+## [Funcionamiento](#Contenido)
 
 Cuando un vehículo llega al parking, se detiene ante la barrera. Para abrirla, tendremos que tocar el pulsador táctil capacitivo.
 El vehículo ingresa al parking e interrumpe la barrera fotoeléctrica, pero la barrera no se bajará **hasta que deje de interrumpirla**, es decir, hasta que su parte trasera la supere.
@@ -15,7 +21,7 @@ Podemos ver todo esto en el siguiente vídeo:
 
 [![Pulsa para ir al vídeo](http://img.youtube.com/vi/jRAFXkPpz1k/0.jpg)](http://www.youtube.com/watch?v=jRAFXkPpz1k "Parking 2019")
 
-## Materiales necesarios
+## [Materiales necesarios](#Contenido)
 
 ### Sensores:
 
@@ -66,7 +72,7 @@ Podemos ver todo esto en el siguiente vídeo:
 - Pegamento termofusible.
 - Puntero láser.
 
-## El puntero láser
+## [El puntero láser] (#Contenido)
 
 Con el puntero láser teníamos un pequeño problema: para encenderlo había que darle al pulsador que lleva en su parte superior. Esto, una vez que estuviera enfocado sobre la fotocélula, podía provocar la desactivación o el mal funcionamiento de la barrera, sencillamente porque se desviara de su posición.
 Entonces pensamos que sería mucho más seguro encender o apagar el láser con un interruptor externo. También sería necesario cambiar la alimentación a una pila de petaca, para lo cual hicimos lo siguiente:
@@ -82,14 +88,14 @@ Entonces pensamos que sería mucho más seguro encender o apagar el láser con u
 ![Barrera láser con puntero y LDR](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/Laser.png)
 ![Circuito de control del láser](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/LaserControl.png)
 
-## Cableado del montaje
+## [Cableado del montaje](#Contenido)
 ![Cableado del montaje](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/Parking2019_bb.png)
 
-## Código en ArduinoBlocks
+## [Programa en ArduinoBlocks](#Contenido)
 
 ![Código en ArduinoBlocks](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/Parking2019AB.png)
 
-## Código Arduino
+## [Código Arduino](#Contenido)
 
 ~~~cpp
 #include <Servo.h>
@@ -163,9 +169,9 @@ void loop()
     }
 ~~~
 
-[Descarga el código directamente](Parking2019.ino)
+[Descarga el código directamente](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/Parking2019.ino)
 
-## Mejoras futuras (TO-DO).
+## [Mejoras futuras (TO-DO)](#Contenido)
 - Control de las plazas libres. Si todo está ocupado, la barrera no abre.
 - Activación y desactivación del láser mediante programación: cuando la barrera esté alta o cuando cambie el estado de un sensor de IR (cambia el estado de la plaza de aparcamiento)
 - Actualmente, el programa queda bloqueado en la apertura de la barrera: si un coche que está aparcado se pone en marcha, su correspondiente led no cambiará de estado hasta que la barrera baje.
