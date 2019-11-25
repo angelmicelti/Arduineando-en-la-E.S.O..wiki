@@ -1,7 +1,9 @@
-# Contenido
+## Contenido
 * [Teclados analógicos](#Teclados-analógicos)
 * [Teclado analógico Keyestudio AD Key](#Teclado-analógico-Keyestudio-AD-Key)
 * [Calibración del teclado](#Calibración-del-teclado)
+---
+---
 
 ## Teclados analógicos
 
