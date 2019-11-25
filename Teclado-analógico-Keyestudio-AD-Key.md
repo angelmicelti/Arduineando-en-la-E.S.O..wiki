@@ -4,7 +4,6 @@
 * [Calibración del teclado](#Calibración-del-teclado)
 * [Vídeo de funcionamiento](#Vídeo-de-funcionamiento)
 ---
----
 
 ## [Teclados analógicos](#Contenido)
 
@@ -14,7 +13,7 @@ Los teclados son muy necesarios en nuestros proyectos, dado que, muy habitualmen
 Un teclado digital precisa de tres cables para su funcionamiento, además de la colocación de una resistencia para poder realizar un pull-up o un pull-down.  
 
 
-He descubierto unos teclados analógicos que permiten obtener, con una sola placa y tres cables, un número bastante elevado de pulsadores. Uno de ellos es éste.  
+He descubierto unos teclados analógicos que permiten obtener, con una sola placa y tres cables, un número bastante elevado de pulsadores, sin necesidad de añadir más componentes electrónicos. Uno de ellos es éste.  
 
 ![KeyestudioADKey](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/KeyestudioAD/KeyestudioADKey.jpg)
 
