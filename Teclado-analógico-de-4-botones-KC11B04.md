@@ -2,10 +2,11 @@
 * [Teclados analógicos](#Teclados-analógicos)
 * [Teclado analógico de 4 botones KC11B04](#Teclado-analógico-de-4-botones-KC11B04)
 * [Calibración del teclado](#Calibración-del-teclado)  
+* [Vídeo de funcionamiento](#Vídeo-de-funcionamiento)
 ---
 
 
-## Teclados analógicos
+## [Teclados analógicos](#Contenido)
 
 Los teclados son muy necesarios en nuestros proyectos, dado que, muy habitualmente, necesitamos que reaccionen a sencillas pulsaciones del usuario.  
 
@@ -16,7 +17,7 @@ Un teclado digital precisa de tres cables para su funcionamiento, además de la 
 He descubierto unos teclados analógicos que permiten obtener, con una sola placa y tres cables, un número bastante elevado de pulsadores. Uno de ellos es éste.  
 
 
-## Teclado analógico de 4 botones KC11B04
+## [Teclado analógico de 4 botones KC11B04](#Contenido)
 
 ![KC11BC04](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/tecladoKC11B04/KC11BC04.jpg)
 
@@ -33,7 +34,7 @@ cuya programación puedes ver en Arduinoblocks, en [este enlace](http://www.ardu
 
 
 
-## Calibración del teclado
+## [Calibración del teclado](#Contenido)
 
 En este teclado, [como se ha visto](#Teclado-analógico-de-4-botones-KC11B04), tenemos cuatro botones sobre la placa, y tres pines:
 - Vcc, alimentación.
@@ -181,7 +182,7 @@ void loop()
     delay(50);
 }
 ~~~
-
+* [Vídeo de funcionamiento](#Contenido)
 El resultado puede verse en el siguiente vídeo:
 
 [![Pulsadores analógicos KC11BC04](http://img.youtube.com/vi/Ix5B5Eizx6A/0.jpg)](http://www.youtube.com/watch?v=Ix5B5Eizx6A "Pulsadores analógicos KC11BC04")
