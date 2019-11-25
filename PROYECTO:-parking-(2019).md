@@ -33,20 +33,19 @@ Podemos ver todo esto en el siguiente vídeo:
 
 ## [Materiales necesarios](#Contenido)
 
-### Sensores:
+### [Sensores](#Contenido)
 
----
 - **Pulsador táctil capacitivo**: lo colocamos a la entrada del parking, para provocar la apertura de la barrera.
 
 ![Sensor táctil capacitivo](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/PulsadorTactil.png)
 
----
+
 
 - **Sensores infrarrojos (IR) TCRT5000**: colocamos un sensor en el suelo de cada una de las plazas del parking, para detectar (por reflexión) la presencia o no de un vehículo en la plaza.
 
 ![Sensor de IR TCRT5000](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/TCRT5000.png)
 
----
+
 
 - **Fotorresistencia LDR**: la colocaremos en serie con una resistencia 10K
 
@@ -54,7 +53,7 @@ Podemos ver todo esto en el siguiente vídeo:
 
 ---
 
-### Actuadores:
+### [Actuadores](#Contenido)
 
 - **Servomotor tipo SG90**: moverá la barrera.
 
@@ -68,7 +67,7 @@ Podemos ver todo esto en el siguiente vídeo:
 
 ---
 
-### Otros componentes electrónicos:
+### [Otros componentes electrónicos](#Contenido)
 - Resistencias 220 ohm
 - Resistencia 10K (divisor de tensión en la LDR)
 - Placa Arduino UNO.
@@ -76,7 +75,7 @@ Podemos ver todo esto en el siguiente vídeo:
 - Pila de petaca (alimentación del puntero)
 - Pinza de cocodrilo.
 
-### Otros Materiales
+### [Otros Materiales](#Contenido)
 - Base de aglomerado e = 16 mm.
 - Contrachapado e = 4 mm.
 - Pegamento termofusible.
