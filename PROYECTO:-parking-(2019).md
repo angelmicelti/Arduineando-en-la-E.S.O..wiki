@@ -81,7 +81,7 @@ Podemos ver todo esto en el siguiente vídeo:
 - Pegamento termofusible.
 - Puntero láser.
 
-## [El puntero láser] (#Contenido)
+## [El puntero láser](#Contenido)
 
 Con el puntero láser teníamos un pequeño problema: para encenderlo había que darle al pulsador que lleva en su parte superior. Esto, una vez que estuviera enfocado sobre la fotocélula, podía provocar la desactivación o el mal funcionamiento de la barrera, sencillamente porque se desviara de su posición.
 Entonces pensamos que sería mucho más seguro encender o apagar el láser con un interruptor externo. También sería necesario cambiar la alimentación a una pila de petaca, para lo cual hicimos lo siguiente:
