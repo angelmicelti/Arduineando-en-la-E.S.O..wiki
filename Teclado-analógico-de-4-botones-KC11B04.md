@@ -14,7 +14,7 @@ Los teclados son muy necesarios en nuestros proyectos, dado que, muy habitualmen
 Un teclado digital precisa de tres cables para su funcionamiento, además de la colocación de una resistencia para poder realizar un pull-up o un pull-down.  
 
 
-He descubierto unos teclados analógicos que permiten obtener, con una sola placa y tres cables, un número bastante elevado de pulsadores. Uno de ellos es éste.  
+He descubierto unos teclados analógicos que permiten obtener, con una sola placa y tres cables, un número bastante elevado de pulsadores, sin necesidad de añadir más componentes electrónicos. Uno de ellos es éste.  
 
 
 ## [Teclado analógico de 4 botones KC11B04](#Contenido)
