@@ -2,7 +2,7 @@
 * [Teclados analógicos](#Teclados-analógicos)
 * [Teclado analógico Keyestudio AD Key](#Teclado-analógico-Keyestudio-AD-Key)
 * [Calibración del teclado](#Calibración-del-teclado)
-* [Video de funcionamiento](#Vídeo-de-funcionamiento)
+* [Vídeo de funcionamiento](#Vídeo-de-funcionamiento)
 ---
 ---
 
@@ -115,9 +115,9 @@ void loop()
     delay(50);
 }
 ~~~
-## Video de funcionamiento. 
+## Vídeo de funcionamiento. 
 
 Finalmente, podemos ver el vídeo de funcionamiento:  
 
 
-[![Pulsadors analógicos Keyestudio AD Key](http://img.youtube.com/vi/wKUUPtoOMPc/0.jpg)](http://www.youtube.com/watch?v=wKUUPtoOMPc "Pulsadores analógicos Keyestudio AD Key")
+[![Pulsador analógico Keyestudio AD Key](http://img.youtube.com/vi/wKUUPtoOMPc/0.jpg)](http://www.youtube.com/watch?v=wKUUPtoOMPc "Pulsadores analógicos Keyestudio AD Key")
