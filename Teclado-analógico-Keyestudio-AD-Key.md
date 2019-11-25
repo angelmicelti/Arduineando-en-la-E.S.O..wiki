@@ -1,6 +1,22 @@
 
+
+## Teclados analógicos
+
+Los teclados son muy necesarios en nuestros proyectos, dado que, muy habitualmente, necesitamos que reaccionen a sencillas pulsaciones del usuario.  
+
+
+Un teclado digital precisa de tres cables para su funcionamiento, además de la colocación de una resistencia para poder realizar un pull-up o un pull-down.  
+
+
+He descubierto unos teclados analógicos que permiten obtener, con una sola placa y tres cables, un número bastante elevado de pulsadores. Uno de ellos es éste.  
+
 ![KeyestudioADKey](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/KeyestudioAD/KeyestudioADKey.jpg)
 
+
+
+
+
+## Teclado analógico Keyestudio AD Key. 
 Este teclado posee 5 botones, y son cinco las salidas que nos ofrece, dado que sólo se ofrece salida cuando se pulsa un único botón (curiosamente, **aunque hay más botones, tenemos menos salidas**).
 Podemos encontrar este teclado en [este enlace](https://www.keyestudio.com/keyestudio-ad-key-button-module-for-arduino-p0589.html).
 
