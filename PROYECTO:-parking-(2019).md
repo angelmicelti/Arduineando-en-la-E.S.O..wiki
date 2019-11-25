@@ -1,6 +1,16 @@
 # [Contenido](#Contenido)
 * [Introducción](#Introducción)
 * [Funcionamiento](#Funcionamiento)
+* [Materiales necesarios](#Materiales-necesarios)
+  - [Sensores](#Sensores)
+  - [Actuadores](@Actuadores)
+  - [Otros componentes electrónicos](#Otros-componentes-electrónicos)
+  - [Otros materiales](#Otros-materiales)
+* [El puntero láser](#El-puntero-láser)
+* [Cableado del montaje](#Cableado-del-montaje)
+* [Programación en Arduinoblocks](#Programación-en-Arduinoblocks)
+* [Código Arduino](#Código-Arduino)
+* [Mejoras futuras (TO-DO)](#Mejoras-futuras-TO-DO)
 ---
 ## [Introducción](#Contenido)  
 
