@@ -179,7 +179,7 @@ void loop()
     }
 ~~~
 
-[Descarga el código directamente](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/parking2019/Parking2019.ino)
+[Descarga el código directamente](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./raw/master/wiki/parking2019/Parking2019.ino)
 
 ## [Mejoras futuras (TO-DO)](#Contenido)
 - Control de las plazas libres. Si todo está ocupado, la barrera no abre.
