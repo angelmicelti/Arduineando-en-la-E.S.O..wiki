@@ -3,7 +3,7 @@
 * [Funcionamiento](#Funcionamiento)
 * [Materiales necesarios](#Materiales-necesarios)
   - [Sensores](#Sensores)
-  - [Actuadores](@Actuadores)
+  - [Actuadores](#Actuadores)
   - [Otros componentes electrónicos](#Otros-componentes-electrónicos)
   - [Otros materiales](#Otros-materiales)
 * [El puntero láser](#El-puntero-láser)
