@@ -1,4 +1,7 @@
-
+# Contenido
+* [Teclados analógicos](#Teclados-analógicos)
+* [Teclado analógico Keyestudio AD Key](#Teclado-analógico-Keyestudio-AD-Key)
+* [Calibración del teclado](#Calibración-del-teclado)
 
 ## Teclados analógicos
 
@@ -16,7 +19,7 @@ He descubierto unos teclados analógicos que permiten obtener, con una sola plac
 
 
 
-## Teclado analógico Keyestudio AD Key. 
+## Teclado analógico Keyestudio AD Key 
 Este teclado posee 5 botones, y son cinco las salidas que nos ofrece, dado que sólo se ofrece salida cuando se pulsa un único botón (curiosamente, **aunque hay más botones, tenemos menos salidas**).
 Podemos encontrar este teclado en [este enlace](https://www.keyestudio.com/keyestudio-ad-key-button-module-for-arduino-p0589.html).
 
@@ -35,7 +38,7 @@ En este teclado, tenemos cinco botones sobre la placa, y ésta tiene también tr
 
 ---
 
-### Calibración del teclado  
+## Calibración del teclado  
 
 
 Vamos a proceder de una forma muy parecida al [teclado KC11BC04](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/Teclado-anal%C3%B3gico-de-4-botones-KC11B04).  
