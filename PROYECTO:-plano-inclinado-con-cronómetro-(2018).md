@@ -227,7 +227,7 @@ Hemos hecho varias simulaciones en el taller, cambiando el ángulo del plano, y 
 
 
 Observamos que el resultado obtenido empeora para ángulos grandes.
-## [Vídeo del montaje y el funcionamiento](#Contenido)
+## [Vídeo del montaje](#Contenido)
 
 [![Haz clic para ir al vídeo](http://img.youtube.com/vi/6DmfAH4QTb8/0.jpg)](https://youtu.be/6DmfAH4QTb8 "Pulsa para ver el vídeo")
 
