@@ -1,6 +1,4 @@
----
----
-# _*Contenido*_
+# [_*Contenido*_](#Contenido)
 * [Introducción](#Introducción)
 * [Componentes necesarios para el montaje](#Componentes-necesarios-para-el-montaje)
   - [Sensor infrarrojo TCRT5000](#Sensor-infrarrojo-TCRT5000)
@@ -13,9 +11,8 @@
 * [Análisis de los resultados](#Análisis-de-los-resultados)
 * [Futuras mejoras (TO-DO)](#Futuras-mejoras-TO-DO)
 ---
----
 
-# Introducción
+# [Introducción](#Contenido)
 
 Habéis presentado un proyecto en la Semana de la Ciencia y la Tecnología consistente en el estudio del movimiento en un plano inclinado, indicando que las características del movimiento de la bola no dependía de su masa, sino de la aceleración de la gravedad y de la inclinación del plano.
 La ecuación del movimiento para una caída libre nos dice:  
@@ -75,9 +72,9 @@ Esta última expresión nos está diciendo que si conocemos el _espacio recorrid
 Pues bien, para conocer el tiempo de caída es para lo que vamos a diseñar nuestro montaje.  
 
 
-# Componentes necesarios para el montaje  
+# [Componentes necesarios para el montaje](#Contenido)  
 
-## Sensor de Infrarrojos TCRT5000
+## [Sensor de Infrarrojos TCRT5000](#Contenido)
 
 
 Montaremos dos: uno en el inicio del recorrido, para disparar el contador de tiempo, y otro al final, para detenerlo.
@@ -90,7 +87,7 @@ Podemos consultar su datasheet en [este enlace](https://www.vishay.com/docs/8376
 | (1) |  (2)  |
  		 
 
-## Pantalla LCD  
+## [Pantalla LCD](#Contenido)  
 
 Es el componente que utilizaremos para mostrar la información  
 ![Sensor OFF](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/LCD.png) 
@@ -138,21 +135,21 @@ La tarjeta controladora para la que escribiremos nuestro programas.
 
  
 
-## Simulación en TinkerCAD  
+## [Simulación en TinkerCAD](#Contenido)  
 
 En [este otro enlace](https://www.tinkercad.com/things/2kSddm7fYfg) podemos ver una simulación en TinkerCAD del montaje, en la que hemos sustituido los TCRT5000 por dos pulsadores del tipo pushbutton, dado que en TinkerCAD no encontramos a los sensores infrarrojos (se podría haber hecho un montaje similar con una barrera fotoeléctrica, por ejemplo).
 
 ![Montaje](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/montaje.png "Montaje en TinkerCAD")
 
-## Programación
-### Programación en Arduinoblocks
+## [Programación](#Contenido)
+### [Programación en Arduinoblocks](#Contenido)
 
 Hemos desarrollado este programa en Arduinoblocks:  
 ![Programa en Arduinoblocks](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/plano2018/Cron%C3%B3metroAB.png)
 
 que está disponible en [este enlace](http://www.arduinoblocks.com/web/project/28862)  
 
-### Código Arduino
+### [Código Arduino](#Contenido)
  
 ~~~cpp
 
@@ -223,12 +220,12 @@ void loop()
 		
 ~~~
 
-## Análisis de los resultados
+## [Análisis de los resultados](#Contenido)
 
 Hemos hecho varias simulaciones en el taller, cambiando el ángulo del plano, y hemos recogido los resultados obtenidos en el cálculo de “g” en una hoja de cálculo de Google, que puedes ver en [este enlace](https://docs.google.com/spreadsheets/d/1a_K5dn2oWi4HlMN_HgPRX2sAh0X7Iiao06RbShcX1Ik/edit?usp=sharing).
 
 Observamos que el resultado obtenido empeora para ángulos grandes.
 
 
-## Futuras mejoras (TO-DO)
+## [Futuras mejoras (TO-DO)](#Contenido)
 Buscar una explicación a lo que se ha citado en el apartado anterior.
