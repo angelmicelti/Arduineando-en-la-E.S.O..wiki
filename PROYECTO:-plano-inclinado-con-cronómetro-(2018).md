@@ -1,4 +1,4 @@
-# [_*Contenido*_](#Contenido)
+# [Contenido](#Contenido)
 * [Introducción](#Introducción)
 * [Componentes necesarios para el montaje](#Componentes-necesarios-para-el-montaje)
   - [Sensor infrarrojo TCRT5000](#Sensor-infrarrojo-TCRT5000)
@@ -224,7 +224,12 @@ void loop()
 
 Hemos hecho varias simulaciones en el taller, cambiando el ángulo del plano, y hemos recogido los resultados obtenidos en el cálculo de “g” en una hoja de cálculo de Google, que puedes ver en [este enlace](https://docs.google.com/spreadsheets/d/1a_K5dn2oWi4HlMN_HgPRX2sAh0X7Iiao06RbShcX1Ik/edit?usp=sharing).
 
+## [Vídeo](#Contenido)
+
 Observamos que el resultado obtenido empeora para ángulos grandes.
+## [Vídeo del montaje y el funcionamiento](#Contenido)
+
+[![Haz clic para ir al vídeo](http://img.youtube.com/vi/6DmfAH4QTb8/0.jpg)](https://youtu.be/6DmfAH4QTb8 "Pulsa para ver el vídeo")
 
 
 ## [Futuras mejoras (TO-DO)](#Contenido)
