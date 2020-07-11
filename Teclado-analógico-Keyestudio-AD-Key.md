@@ -55,8 +55,8 @@ Utilizamos [el mismo programa](http://www.arduinoblocks.com/web/project/174238) 
 |    :---:    |  :---:  |  :---:  |  :---:  |  :---:  |  :---:  |
 |Valor de A0  |    0    | 144-146 | 330-332 | 505-507 | 741-744 |
 
-Ya sólo nos queda escribir para nuestra placa Keyestudio un programa análogo al que hemos hecho para la placa KC11BC04. Lo encontramos en este enlace.
-Aquí debajo os dejamos también el código:
+Ya sólo nos queda escribir para nuestra placa Keyestudio un programa análogo al que he hecho para la placa KC11BC04. Lo encuentro en este enlace.
+Aquí debajo os dejo también el código:
 
 ~~~cpp
 double teclado;
