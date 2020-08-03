@@ -3,9 +3,9 @@ Basándome en el proyecto de [elprofegarcia](http://elprofegarcia.com),  el cual
   
 [![Haz clic para ir al vídeo](http://img.youtube.com/vi/aF6SSqlQUoc/0.jpg)](https://youtu.be/aF6SSqlQUoc "Encoder rotatorio")
 
-El menú se visualiza en un display LCD y, una vez seleccionada una de las opciones, ser provoca el encendido de un LED.  
+El menú se visualiza en un display LCD y, una vez seleccionada una de las opciones, se produce el encendido de un LED.  
 
-En mi caso, he programado el menú, pero en lugar de poner cinco ledes, he usado un solo LED RGB, con lo cual reducimos el número de pines usados en la placa Arduino.
+En mi caso, he programado el menú, pero en lugar de poner cinco ledes, he usado un solo LED RGB, con lo cual reduzco el número de pines usados en la placa Arduino.
 
 El código ha quedado como sigue:
 
