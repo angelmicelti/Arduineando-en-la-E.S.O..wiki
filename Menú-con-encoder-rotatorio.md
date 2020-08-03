@@ -1,8 +1,10 @@
-Basándome en el proyecto de [elprofegarcia](http://elprofegarcia.com),  el cual puede verse en este vídeo:  
+Basándome en el proyecto de [elprofegarcia](http://elprofegarcia.com),  el cual puede verse en este vídeo:
+
+  
+[![Haz clic para ir al vídeo](http://img.youtube.com/vi/aF6SSqlQUoc/0.jpg)](https://youtu.be/aF6SSqlQUoc "Encoder rotatorio")
 
 
-
-He ensayado el menú, pero trasladando todos los ledes a un solo LED RGB.
+He programado el menú, pero trasladando todos los ledes a un solo LED RGB, con lo cual reducimos el número de pines usados.
 
 El código ha quedado como sigue:
 
