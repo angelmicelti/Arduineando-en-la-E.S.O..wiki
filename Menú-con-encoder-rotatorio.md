@@ -22,17 +22,17 @@ El código ha quedado como sigue:
  GND ------>  GND  
   
  Conexiones del I2C al Arduino:
- I2C ---->  Arduino
- SCL        A5      
- SDA        A4
- VCC        5V
- GND        GND  
+ I2C ----> Arduino
+ SCL ----> A5      
+ SDA ----> A4
+ VCC ----> 5V
+ GND ----> GND  
  
 Conexion del LED RGB
 Pin R ---> D9
 Pin G ---> D10
 Pin B ---> D11
-GND ---->  GND
+GND -----> GND
 */
 
 #include<Wire.h>
