@@ -28,11 +28,11 @@ El código ha quedado como sigue:
  VCC ----> 5V
  GND ----> GND  
  
-Conexion del LED RGB
-Pin R ---> D9
-Pin G ---> D10
-Pin B ---> D11
-GND -----> GND
+ Conexion del LED RGB
+ Pin R ---> D9
+ Pin G ---> D10
+ Pin B ---> D11
+ GND -----> GND
 */
 
 #include<Wire.h>
