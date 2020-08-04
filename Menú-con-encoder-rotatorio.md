@@ -14,12 +14,12 @@ El código ha quedado como sigue:
  Debe instalar la libreria LiquidCrystal_I2C para que le funcione el programa
  
  Conexión del encoder al Arduino
- Encoder---->  Arduino
- CLK            2      
- DT             3
- SW             4
- +              5V
- GND            GND  
+ Encoder ---->  Arduino
+ CLK ---->      2      
+ DT ---->       3
+ SW ---->       4
+ + ---->        5V
+ GND  ---->     GND  
   
  Conexiones del I2C al Arduino:
  I2C ---->  Arduino
@@ -29,10 +29,10 @@ El código ha quedado como sigue:
  GND        GND  
  
 Conexion del LED RGB
-Pin Rojo ---> D9
-Pin Verde ---> D10
-Pin Azul ---> D11
- 
+Pin R ---> D9
+Pin G ---> D10
+Pin B ---> D11
+GND ---->  GND
 */
 
 #include<Wire.h>
