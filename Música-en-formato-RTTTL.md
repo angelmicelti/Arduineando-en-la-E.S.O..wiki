@@ -3,6 +3,10 @@
 ### Música al activar un pulsador
 Mira [este enlace](http://www.arduinoblocks.com/web/project/196674).  
 
+
+![Selección de melodía con pulsador](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/RTTTL/RTTTL1AB.png). 
+
+
 **Código ArduinoBlocks**
 ~~~
 #include "ABlocks_Button.h"
@@ -49,6 +53,8 @@ void loop()
 
 ### Música con ¡un mando a distancia por infrarrojos!
 Mira [este enlace](http://www.arduinoblocks.com/web/project/196764).  
+
+![Selección de música con un mando infrarrojo](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/RTTTL/RTTL2AB.png)
 
 **Código ArduinoBlocks**  
 
