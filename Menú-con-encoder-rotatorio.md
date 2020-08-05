@@ -141,3 +141,7 @@ void encoder()  {                //Función que determina el sentido del giro de
   }           
 }
 ~~~
+
+Y el resultado del montaje y la programación puede verse a continuación:  
+
+[![Haz clic para ir al vídeo](http://img.youtube.com/vi/QpYk6k8SJi0/0.jpg)](https://youtu.be/QpYk6k8SJi0 "Encoder rotatorio")
