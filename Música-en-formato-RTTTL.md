@@ -55,6 +55,10 @@ void loop()
 ### Música con ¡un mando a distancia por infrarrojos!
 Mira [este enlace](http://www.arduinoblocks.com/web/project/196764).  
 
+
+Descarga el archivo ArduinoBlocks haciendo clic [aquí](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./raw/master/wiki/RTTTL/RTTTL2AB.abp) 
+
+
 ![Selección de música con un mando infrarrojo](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/RTTTL/RTTTL2AB.png)
 
 **Código ArduinoBlocks**  
