@@ -5,7 +5,7 @@
   + [Vídeo explicado por el alumnado](#Vídeo-explicado-por-el-alumnado)
 ---
 
-## [Materiales necesarios](#Contenido)
+# [Materiales necesarios](#Contenido)
 
 - Dos diapasones
 - Dos ledes
