@@ -1,4 +1,6 @@
-![Sensor de temperatura DS18B20](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/DS18B20/ds18b20-cables-tipo-a.jpg "Sensor de temperatura DS18B20")
+![Sensor de temperatura DS18B20](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/DS18B20/ds18b20-cables-tipo-a.jpg "Sensor de temperatura DS18B20")  
+
+
 Voy a programar dos sensores de este tipo, utilizando Arduinoblocks para la programación, y aprovechando el artículo disponible en esta dirección.
 
 He programado dos modos:
