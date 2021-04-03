@@ -16,6 +16,7 @@
 * ### [Teclado analógico Keyestudio AD Key](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/Teclado-anal%C3%B3gico-Keyestudio-AD-Key)
 * ### [Música en formato RTTTL](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/M%C3%BAsica-en-formato-RTTTL)
 * ### [Menú con un encoder rotatorio](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/Men%C3%BA-con-encoder-rotatorio)
+* ### [Sensor de temperatura DS18B20](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/Sensor-de-temperatura-DS18B20)
 
 ## Varios
 * ### [El bus I2C](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/Bus-I2C)
