@@ -5,7 +5,7 @@ En este caso, he construido (sí, es sencillo, pero es que es el primero) un coc
 Vamos a ir por partes...
 
 
-**El chasis 2WD** 
+_**El chasis 2WD**_ 
 
 Para este primer proyecto elegí un chasis de los más sencillos: dos motores con reductora como elementos motrices y una rueda loca en el lado opuesto.
 La direccionalidad del coche la conseguimos mediante las combinación de las ruedas motrices, según está tabla:
