@@ -18,4 +18,6 @@ La direccionalidad del coche la conseguimos mediante las combinación de las rue
 
 **Programación con Arduinoblocks** 
 
-**Conexión bluetooth**
+**Conexión bluetooth**  
+
+**Aplicación Bluetooth Electronics**
