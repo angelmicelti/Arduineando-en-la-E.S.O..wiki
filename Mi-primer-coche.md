@@ -5,7 +5,8 @@ TO-DO.
 
 Para este primer proyecto elegí un chasis de los más sencillos: dos motores con reductora como elementos motrices y una rueda loca en el lado opuesto.
 La direccionalidad del coche las conseguirnos mediante las combinación de las ruedas motrices, según está tabla:
-|Motor 1|Motor 2| Movimiento del coche|  
+| Motor 1 | Motor 2 | Movimiento del coche |
+  | -- | -- | -- |
 
 **El driver L9110**
 
