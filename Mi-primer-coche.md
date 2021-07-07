@@ -18,7 +18,23 @@ La direccionalidad del coche la conseguimos mediante las combinación de las rue
 ---   
 
 
-**El driver L9110**
+**El driver L9110**  
+Es bien sabido que un motor de corriente continua, dado su consumo de corriente, no puede conectarse directamente a la placa de Arduino. Necesita lo que conocemos como **driver**.
+Existen diferentes tipos de driver para motores D.C., dependiendo del consumo de corriente del motor.  
+
+El circuito L293D nos permite controlar dos motores D.C., aunque necesita de una placa protoboard y de realizar un cableado que siempre nos puede fallar.  
+
+TO-DO FOTO. 
+
+
+El shield L293N nos permite controlar también dos motores de D.C., pero puede resultar excesivo para mí sencillo proyecto.  
+
+TO-DO FOTO
+
+Trasteando por el equipamiento que tenía por casa, encontré otro driver, el L9110, que permite controlar dos motores D.C. que no consuman más de 1 A cada uno. ¡Pues este iba a ser!  
+
+TO-DO FOTO
+
 ---   
 
 
@@ -26,7 +42,8 @@ La direccionalidad del coche la conseguimos mediante las combinación de las rue
 ---   
 
 
-**Programación con Arduinoblocks** 
+**Programación con Arduinoblocks**  
+Podría abordar la programación con el código Arduino y el IDE pero, existiendo esta herramienta maravillosa que es [Arduinoblocks](www.arduinoblocks.com), ¿para qué nos vamos a quebrar la cabeza?
 ---   
 
 
