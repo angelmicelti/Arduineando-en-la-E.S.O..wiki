@@ -42,10 +42,12 @@ TO-DO FOTO
 ---   
 
 
-**Programación con Arduinoblocks**  
+**Programación con Arduinoblocks**   
 
 
-Podría abordar la programación con el código Arduino y el IDE pero, existiendo esta herramienta maravillosa que es [Arduinoblocks](www.arduinoblocks.com), ¿para qué nos vamos a quebrar la cabeza?
+Podría abordar la programación con el código Arduino y el IDE pero, existiendo esta herramienta maravillosa que es [Arduinoblocks](www.arduinoblocks.com), ¿para qué nos vamos a quebrar la cabeza?  
+
+
 ---   
 
 
