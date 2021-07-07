@@ -65,7 +65,7 @@ TO-DO FOTO
 _**Aplicación Bluetooth Electronics**_  
 
 
-Aunque sería muy molón tener una aplicación específica para el control del coche, de momento me voy a apañar con la aplicación [**Bluetooth Electronics**]().  
+Aunque sería muy molón tener una aplicación específica para el control del coche, de momento me voy a apañar con la aplicación [**Bluetooth Electronics**](https://play.google.com/store/apps/details?id=com.keuwl.arduinobluetooth).  
 
 Esta aplicación nos permite crear paneles para interaccionar con Arduino vía bluetooth.
 
