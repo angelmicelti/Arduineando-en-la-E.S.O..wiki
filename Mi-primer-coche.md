@@ -1,4 +1,8 @@
-TO-DO. 
+Siempre he querido implementar un coche controlado con Arduino, con las diferentes posibilidades que éste plantea.  
+
+En este caso, he construido (sí, es sencillo, pero es que es el primero) un coche controlado por bluetooth con cuatro direcciones de movimiento.  
+
+Vamos a ir por partes...
 
 
 **El chasis 2WD** 
@@ -16,11 +20,21 @@ La direccionalidad del coche la conseguimos mediante las combinación de las rue
 
 **El driver L9110**
 ---   
+
+
 **La placa Keyestudio UNO** 
 ---   
+
+
 **Programación con Arduinoblocks** 
 ---   
+
+
 **Conexión bluetooth**  
 ---   
+
+
 **Aplicación Bluetooth Electronics** 
 ---   
+
+
