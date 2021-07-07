@@ -16,4 +16,6 @@ La direccionalidad del coche la conseguimos mediante las combinación de las rue
 
 **La placa Keyestudio UNO**. 
 
-**Programación con Arduinoblocks**
+**Programación con Arduinoblocks**. 
+
+**Conexión bluetooth**
