@@ -18,7 +18,7 @@ La direccionalidad del coche la conseguimos mediante las combinación de las rue
 ---   
 
 
-**El driver L9110**  
+_**El driver L9110**_  
 Es bien sabido que un motor de corriente continua, dado su consumo de corriente, no puede conectarse directamente a la placa de Arduino. Necesita lo que conocemos como **driver**.
 Existen diferentes tipos de driver para motores D.C., dependiendo del consumo de corriente del motor.  
 
@@ -38,11 +38,11 @@ TO-DO FOTO
 ---   
 
 
-**La placa Keyestudio UNO** 
+_**La placa Keyestudio UNO**_ 
 ---   
 
 
-**Programación con Arduinoblocks**   
+_**Programación con Arduinoblocks**_   
 
 
 Podría abordar la programación con el código Arduino y el IDE pero, existiendo esta herramienta maravillosa que es [Arduinoblocks](www.arduinoblocks.com), ¿para qué nos vamos a quebrar la cabeza?  
@@ -51,10 +51,12 @@ Podría abordar la programación con el código Arduino y el IDE pero, existiend
 ---   
 
 
-**Conexión bluetooth**  
+_**Conexión bluetooth**_  
+
+
 ---   
 
-**Aplicación Bluetooth Electronics**  
+_**Aplicación Bluetooth Electronics**_  
 
 
 Aunque sería muy molón tener una aplicación específica para el control del coche, de momento me voy a apañar con la aplicación [**Bluetooth Electronics**]().  
