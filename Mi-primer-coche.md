@@ -53,7 +53,11 @@ Podría abordar la programación con el código Arduino y el IDE pero, existiend
 ---   
 
 
-_**Conexión bluetooth**_  
+_**Conexión bluetooth**_   
+
+La conexión bluetooth la vamos a realizar mediante un transceptor del tipo HC-06.  
+
+TO-DO FOTO
 
 
 ---   
