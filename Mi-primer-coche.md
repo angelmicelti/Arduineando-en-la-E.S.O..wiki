@@ -7,10 +7,10 @@ Para este primer proyecto elegí un chasis de los más sencillos: dos motores co
 La direccionalidad del coche la conseguimos mediante las combinación de las ruedas motrices, según está tabla:
 | Motor 1 | Motor 2 | Movimiento del coche |
   | -- | -- | -- |
-|Adelante|Adelante| Adelante|
-|Adelante|Atrás| Giro a izquierda|
-|Atrás|Adelante| Giro a derecha|
-|Atrás|Atrás| Atrás|
+|Adelante|Adelante| Movimiento **adelante**|
+|Adelante|Atrás| Giro a **izquierda**|
+|Atrás|Adelante| Giro a **derecha**|
+|Atrás|Atrás| Movimiento **atrás**|
 
 **El driver L9110**
 
