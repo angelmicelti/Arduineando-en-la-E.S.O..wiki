@@ -15,11 +15,12 @@ La direccionalidad del coche la conseguimos mediante las combinación de las rue
 
 
 **El driver L9110**
-
+---   
 **La placa Keyestudio UNO** 
-
+---   
 **Programación con Arduinoblocks** 
-
+---   
 **Conexión bluetooth**  
-
-**Aplicación Bluetooth Electronics**
+---   
+**Aplicación Bluetooth Electronics** 
+---   
