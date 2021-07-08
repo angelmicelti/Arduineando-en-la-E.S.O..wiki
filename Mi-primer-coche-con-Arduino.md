@@ -38,10 +38,10 @@ TO-DO FOTO
 ---   
 
 
-_**La placa Keyestudio UNO ks0172**_  
+_**La placa Keyestudio UNO KS0172**_  
 
-La placa [Keyestudio UNO ks0172](https://wiki.keyestudio.com/Ks0172_keyestudio_UNO_with_Pin_Header_Interface)  se comporta exactamente igual que un Arduino UNO, pero tiene tres pines por cada entrada/salida: uno de alimentación, otro de masa, y otro de señal.  
-Esto nos permite un conexionado mucho más fácil para determinados sensores y actuadores.  
+La placa [Keyestudio UNO KS0172](https://wiki.keyestudio.com/Ks0172_keyestudio_UNO_with_Pin_Header_Interface)  se comporta exactamente igual que un Arduino UNO, pero tiene tres pines por cada entrada/salida: uno de alimentación, otro de masa, y otro de señal.  
+Esto nos permite una conexión mucho más cómoda para determinados sensores y actuadores que vienen integrados en PCB con estos tres terminales.  
 
 
 ---   
