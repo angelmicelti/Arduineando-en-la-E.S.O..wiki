@@ -68,8 +68,7 @@ _**Conexión bluetooth**_
 
 La conexión bluetooth la vamos a realizar mediante un transceptor del tipo HC-06.  
 
-TO-DO FOTO
-
+![Transceptor bluetooth HC-06](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/hc06.jpg "Transceptor bluetooth HC-06")  
 
 ---   
 
