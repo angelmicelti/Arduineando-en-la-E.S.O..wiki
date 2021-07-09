@@ -7,7 +7,11 @@ Vamos a ir por partes...
 
 _**El chasis 2WD**_ 
 
-Para este primer proyecto elegí un chasis de los más sencillos: dos motores con reductora como elementos motrices y una rueda loca en el lado opuesto.
+Para este primer proyecto elegí un chasis de los más sencillos: dos motores con reductora como elementos motrices y una rueda loca en el lado opuesto.  
+
+![Chasis 2WD](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Chasis2WD.png "Chasis 2WD")  
+
+
 La direccionalidad del coche la conseguimos mediante las combinación de las ruedas motrices, según está tabla:
 | Motor 1 | Motor 2 | Movimiento del coche |
   | -- | -- | -- |
