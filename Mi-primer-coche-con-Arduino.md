@@ -28,7 +28,7 @@ Existen diferentes tipos de driver para motores D.C., dependiendo del consumo de
 
 El circuito L293D nos permite controlar dos motores D.C., aunque necesita de una placa protoboard y de realizar un cableado que siempre nos puede fallar.  
 
-TO-DO FOTO. 
+![Driver L293D](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/L293D.jpg "Chip L293D")  
 
 
 El shield L293N nos permite controlar también dos motores de D.C., pero puede resultar excesivo para mí sencillo proyecto.  
