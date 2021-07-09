@@ -26,18 +26,18 @@ _**El driver L9110**_
 Es bien sabido que un motor de corriente continua, dado su consumo de corriente, no puede conectarse directamente a la placa de Arduino. Necesita lo que conocemos como **driver**.
 Existen diferentes tipos de driver para motores D.C., dependiendo del consumo de corriente del motor.  
 
-El circuito L293D nos permite controlar dos motores D.C., aunque necesita de una placa protoboard y de realizar un cableado que siempre nos puede fallar.  
+El circuito integrado (chip) L293D nos permite controlar dos motores D.C., aunque necesita de una placa protoboard y de realizar un cableado que siempre nos puede fallar.  
 
 ![Driver L293D](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/L293D.jpg "Chip L293D")  
 
 
 El shield L293N nos permite controlar también dos motores de D.C., pero puede resultar excesivo para mí sencillo proyecto.  
 
-TO-DO FOTO
+![Driver L293N](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/L298N.jpg "Driver L298N")  
 
 Trasteando por el equipamiento que tenía por casa, encontré otro driver, el L9110, que permite controlar dos motores D.C. que no consuman más de 1 A cada uno. ¡Pues este iba a ser!  
 
-TO-DO FOTO
+![Driver L9110](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/L9110.jpg "Driver L9110")  
 
 ---   
 
