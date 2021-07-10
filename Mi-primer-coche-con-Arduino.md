@@ -18,7 +18,7 @@ En el siguiente esquema indicamos el nombre de los motores:
 
 La direccionalidad del coche la conseguimos mediante las combinación de las ruedas motrices, según está tabla:
 | Motor 1 | Motor 2 | Movimiento del coche |
-  | -- | -- | -- |
+  | :-: | :-: | :-: |
 |Adelante|Adelante| Movimiento **adelante**|
 |Adelante|Atrás| Giro a **izquierda**|
 |Atrás|Adelante| Giro a **derecha**|
@@ -95,7 +95,7 @@ La interacción con el programa de Arduino es muy sencilla: cada botón envía u
 
 
 | BOTÓN | IMAGEN | CARÁCTER ENVIADO | FUNCIÓN |
-| --- | --- | --- | --- |
+| :-: | :-: | :-: | :-: |
 | Flecha arriba | ![Flecha UP](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/U.jpg "Flecha arriba") | U | Movimiento hacia adelante |
 | Flecha derecha | ![Flecha RIGHT](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/R.jpg "Flecha derecha") | R | Giro hacia la derecha |
 | Flecha abajo | ![Flecha DOWN](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/D.jpg "Flecha abajo") |D | Movimiento hacia atrás |
