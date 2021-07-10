@@ -17,7 +17,7 @@ En el siguiente esquema indicamos el nombre de los motores:
 
 
 La direccionalidad del coche la conseguimos mediante las combinación de las ruedas motrices, según está tabla:
-| Motor 1 | Motor 2 | Movimiento del coche |
+| MOTOR 1 | MOTOR 2 | MOVIMIENTO DEL COCHE|
   | :-: | :-: | :-: |
 |Adelante|Adelante| Movimiento **adelante**|
 |Adelante|Atrás| Giro a **izquierda**|
