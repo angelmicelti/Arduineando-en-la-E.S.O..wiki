@@ -94,13 +94,13 @@ Los botones con flechas sirven para mover el vehículo en la dirección indicada
 La interacción con el programa de Arduino es muy sencilla: cada botón envía un carácter al ser pulsado, según la tabla siguiente:  
 
 
-| Botón | Imagen | Carácter enviado |
-| --- | --- | --
-| Flecha arriba | ![Flecha UP](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/U.jpg "Flecha arriba") | U |
-| Flecha derecha | ![Flecha RIGHT](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/R.jpg "Flecha derecha") | R |
-| Flecha abajo | ![Flecha DOWN](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/D.jpg "Flecha abajo") |D |
-| Flecha izquierda | ![Flecha LEFT](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/L.jpg "Flecha izquierda") | L |
-| Aspa | ![STOP](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/S.jpg "Parada") | S |
+| BOTÓN | IMAGEN | CARÁCTER ENVIADO | FUNCIÓN |
+| --- | --- | --- | --- |
+| Flecha arriba | ![Flecha UP](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/U.jpg "Flecha arriba") | U | Movimiento hacia adelante |
+| Flecha derecha | ![Flecha RIGHT](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/R.jpg "Flecha derecha") | R | Giro hacia la derecha |
+| Flecha abajo | ![Flecha DOWN](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/D.jpg "Flecha abajo") |D | Movimiento hacia atrás |
+| Flecha izquierda | ![Flecha LEFT](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/L.jpg "Flecha izquierda") | L | Giro hacia la izquierda |
+| Aspa | ![STOP](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/S.jpg "Parada") | S | Parada |
 ---   
 
 
