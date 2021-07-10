@@ -86,7 +86,21 @@ Esta aplicación nos permite crear paneles para interaccionar con Arduino vía b
 
 Para controlar el coche he creado el siguiente panel:  
 
-![Panel de control para el coche 2WD](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/PanelControl.jpg "Panel de control para el coche 2WD")
+![Panel de control para el coche 2WD](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/PanelControl.jpg "Panel de control para el coche 2WD")  
+
+Los botones con flechas sirven para mover el vehículo en la dirección indicada por la flecha. El botón que contiene un aspa sirve para detener el movimiento.  
+
+
+La interacción con el programa de Arduino es muy sencilla: cada botón envía un carácter al ser pulsado, según la tabla siguiente:  
+
+
+| Botón | Carácter enviado |
+| --- | --- |
+| Flecha arriba | U |
+| Flecha derecha | R |
+| Flecha abajo | D |
+| Flecha izquierda | L |
+| Aspa | S |
 ---   
 
 
