@@ -97,10 +97,10 @@ La interacción con el programa de Arduino es muy sencilla: cada botón envía u
 | Botón | Imagen | Carácter enviado |
 | --- | --- | --
 | Flecha arriba | ![Flecha UP](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/U.jpg "Flecha arriba") | U |
-| Flecha derecha | ![Flecha RIGHT](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/R.jpg "Flecha arriba") | R |
-| Flecha abajo | D |
-| Flecha izquierda | L |
-| Aspa | S |
+| Flecha derecha | ![Flecha RIGHT](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/R.jpg "Flecha derecha") | R |
+| Flecha abajo | ![Flecha DOWN](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/D.jpg "Flecha abajo") |D |
+| Flecha izquierda | ![Flecha LEFT](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/L.jpg "Flecha izquierda") | L |
+| Aspa | ![STOP](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/S.jpg "Parada") | S |
 ---   
 
 
