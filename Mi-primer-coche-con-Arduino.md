@@ -82,8 +82,11 @@ Aunque sería muy molón tener una aplicación específica para el control del c
 ![Aplicación Bluetooth Electronics para Android](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/BluetoothElectronics.jpg "Aplicación Bluetooth Electronics para Android")  
 
 
-Esta aplicación nos permite crear paneles para interaccionar con Arduino vía bluetooth de una forma muy sencilla.
+Esta aplicación nos permite crear paneles para interaccionar con Arduino vía bluetooth de una forma muy sencilla.  
 
+Para controlar el coche he creado el siguiente panel:  
+
+![Panel de control para el coche 2WD](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/PanelControl.jpg "Panel de control para el coche 2WD")
 ---   
 
 
