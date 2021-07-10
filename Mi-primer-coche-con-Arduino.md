@@ -84,6 +84,16 @@ La conexión bluetooth la vamos a realizar mediante un transceptor del tipo HC-0
 
 ![Transceptor bluetooth HC-06](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/hc06.jpg "Transceptor bluetooth HC-06")  
 
+El HC-06 tiene dos pines de alimentación (Vcc y GND) y dos pines de datos (Rx y Tx). Los conecto con cables de diferente color para distinguirlos fácilmente. Veamos la siguiente imagen:  
+
+![Conexión de cables en el módulo HC-06](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/ConexionHC06.jpg "Conexión de cables en el módulo HC-06")  
+
+Posteriormente, el otro extremo de cada cable lo llevo a la placa Keyestudio UNO, teniendo en cuenta que el Tx del bluetooth debe conectarse con el Rx de la placa y el Rx del bluetooth debe conectarse al Tx de la placa.  Los cables de alimentación los pongo en los pines de alimentación de D1, como indica la imagen:  
+
+![Conexión de cables a la placa Arduino UNO](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/ConexionUNO.jpg "Conexión de cables a la placa Arduino UNO")  
+
+
+
 ---   
 
 _**Aplicación Bluetooth Electronics**_  
