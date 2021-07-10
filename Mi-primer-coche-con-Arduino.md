@@ -79,6 +79,9 @@ _**Aplicación Bluetooth Electronics**_
 
 Aunque sería muy molón tener una aplicación específica para el control del coche, de momento me voy a apañar con la aplicación [Bluetooth Electronics](https://www.keuwl.com/apps/bluetoothelectronics/), disponible en el [**Play Store de Android**](https://play.google.com/store/apps/details?id=com.keuwl.arduinobluetooth).  
 
+![Aplicación Bluetooth Electronics para Android](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/BluetoothElectronics.jpg "Aplicación Bluetooth Electronics para Android")  
+
+
 Esta aplicación nos permite crear paneles para interaccionar con Arduino vía bluetooth de una forma muy sencilla.
 
 ---   
