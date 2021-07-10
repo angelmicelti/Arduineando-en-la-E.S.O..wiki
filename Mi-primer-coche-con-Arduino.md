@@ -92,7 +92,7 @@ Posteriormente, el otro extremo de cada cable lo llevo a la placa Keyestudio UNO
 
 ![Conexión de cables a la placa Arduino UNO](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/ConexionUNO.jpg "Conexión de cables a la placa Arduino UNO")  
 
-
+**OJO**: es fundamental que cuando cargue el programa a la placa desconecte los pines D0 y D1, para dejar libre el puerto serie.
 
 ---   
 
