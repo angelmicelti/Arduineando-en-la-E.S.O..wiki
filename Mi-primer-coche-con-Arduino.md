@@ -94,10 +94,10 @@ Los botones con flechas sirven para mover el vehículo en la dirección indicada
 La interacción con el programa de Arduino es muy sencilla: cada botón envía un carácter al ser pulsado, según la tabla siguiente:  
 
 
-| Botón | Carácter enviado |
-| --- | --- |
-| Flecha arriba | U |
-| Flecha derecha | R |
+| Botón | Imagen | Carácter enviado |
+| --- | --- | --
+| Flecha arriba | ![Flecha UP](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/U.jpg "Flecha arriba") | U |
+| Flecha derecha | ![Flecha RIGHT](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/R.jpg "Flecha arriba") | R |
 | Flecha abajo | D |
 | Flecha izquierda | L |
 | Aspa | S |
