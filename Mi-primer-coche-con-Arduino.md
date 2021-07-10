@@ -65,14 +65,14 @@ Podría hacer el programa en el IDE Arduino pero, existiendo esta herramienta ma
 Pues bien, el código que he creado se puede dividir en tres partes:  
 
 _CÓDIGO PRINCIPAL_  
-![Programa (1)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa1Bucles.jpg "Inicialización y bucle")  
+![Programa (1)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa1Bucles.png "Inicialización y bucle")  
 
 
 _FUNCIONES DE MOVIMIENTO_  
-![Programa (2)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa2FuncionesMovimiento.jpg "Funciones para el movimiento del coche")  
+![Programa (2)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa2FuncionesMovimiento.png "Funciones para el movimiento del coche")  
 
 _RUTINAS DE LOS MOTORES_  
-![Programa (3)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa3RutinaMotores.jpg "Rutinas para el movimiento de los motores")  
+![Programa (3)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa3RutinaMotores.png "Rutinas para el movimiento de los motores")  
   
 
 ---   
