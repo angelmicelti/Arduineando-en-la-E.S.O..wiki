@@ -113,7 +113,7 @@ Para controlar el coche he creado el siguiente panel:
 Los botones con flechas sirven para mover el vehículo en la dirección indicada por la flecha. El botón que contiene un aspa sirve para detener el movimiento.  
 
 
-La interacción con el programa de Arduino es muy sencilla: cada botón envía un carácter al ser pulsado, según la tabla siguiente:  
+La interacción con el programa de Arduino es muy sencilla: cada botón envía, por el puerto serie, un carácter al ser pulsado, según la tabla siguiente:  
 
 
 | BOTÓN | IMAGEN | CARÁCTER ENVIADO | FUNCIÓN |
@@ -125,4 +125,4 @@ La interacción con el programa de Arduino es muy sencilla: cada botón envía u
 | Aspa | ![STOP](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/S.jpg "Parada") | S | Parada |
 ---   
 
-
+El programa principal decide, en función del carácter recibido, sobre la acción a tomar.
