@@ -46,6 +46,14 @@ Trasteando por el equipamiento que tenía por casa, encontré otro driver, el **
 El pinout de esta placa lo puedes apreciar en esta otra imagen:
 ![Pinout del driver L9110](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/L9110Pinout.jpg "Pinout del driver L9110")  
 
+Los motores los conectaré a los terminales de color verde. Por otra parte, en los pines de la izquierda conectaré los cables que irán a Arduino, según la siguiente distribución:  
+
+MOTOR | TERMINAL | COLOR DEL CABLE | PIN ARDUINO
+:-: | :-: | :-: | :-: 
+1 | B-1 | Azul | D12
+1 | B-2 | Amarillo | D11
+2 | A-1 | Naranja | D10
+2 | A-2 | Marrón | D9
 ---   
 
 
