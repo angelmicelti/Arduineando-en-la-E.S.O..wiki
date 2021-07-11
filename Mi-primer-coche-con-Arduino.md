@@ -39,9 +39,12 @@ El **shield L293N** nos permite controlar también dos motores de D.C., pero pue
 
 ![Driver L293N](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/L298N.jpg "Driver L298N")  
 
-Trasteando por el equipamiento que tenía por casa, encontré otro driver, el **L9110**, que permite controlar dos motores D.C. que no consuman más de 1 A cada uno. ¡Pues este iba a ser el que iba a usar!  
+Trasteando por el equipamiento que tenía por casa, encontré otro driver, el **L9110**, que permite controlar dos motores D.C. que no consuman más de 1 A cada uno. ¡Pues este iba a ser el que iba a usar! Aquí te dejo una imagen para que lo reconozcas.  
 
 ![Driver L9110](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/L9110.jpg "Driver L9110")  
+
+El pinout de esta placa lo puedes apreciar en esta otra imagen:
+![Pinout del driver L9110](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/L9110Pinout.jpg "Pinout del driver L9110")  
 
 ---   
 
