@@ -82,7 +82,7 @@ _**Conexión bluetooth**_
 
 La conexión bluetooth la vamos a realizar mediante un transceptor del tipo HC-06.  
 
-![Transceptor bluetooth HC-06](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/hc06.jpg "Transceptor bluetooth HC-06")  
+[![Transceptor bluetooth HC-06](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/hc06.jpg "Transceptor bluetooth HC-06")](http://wiki.sunfounder.cc/index.php?title=Bluetooth_Transceiver_Module_HC-06)  
 
 El HC-06 tiene dos pines de alimentación (Vcc y GND) y dos pines de datos (Rx y Tx). Los conecto con cables de diferente color para distinguirlos fácilmente. Veamos la siguiente imagen:  
 
