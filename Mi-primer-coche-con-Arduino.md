@@ -60,7 +60,7 @@ Esto nos permite una conexión mucho más cómoda para determinados sensores y a
 _**Programación con Arduinoblocks**_   
 
 
-Podría hacer el programa en el IDE Arduino pero, existiendo esta herramienta maravillosa que es [Arduinoblocks](www.arduinoblocks.com),  ¿para qué nos vamos a quebrar la cabeza?  
+Podría hacer el programa en el IDE Arduino pero, existiendo esta herramienta maravillosa que es [Arduinoblocks](http://www.arduinoblocks.com),  ¿para qué nos vamos a quebrar la cabeza?  
 
 Pues bien, el código que he creado se puede dividir en tres partes:  
 
