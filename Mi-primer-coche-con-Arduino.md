@@ -5,17 +5,17 @@ En este caso, he construido (sí, es sencillo, pero es que es el primero) un coc
 ÍNDICE DE CONTENIDO  
 
 
-* [El chasis 2WD](#El-chasis-2WD)  
+* [El chasis 2WD](#el-chasis-2WD)  
 
-* [El driver L9110](#El-driver-L9110)  
+* [El driver L9110](#el-driver-L9110)  
 
-* [La placa Keyestudio UNO KS0172](#La-placa-Keyestudio-UNO-KS0172)  
+* [La placa Keyestudio UNO KS0172](#la-placa-Keyestudio-UNO-KS0172)  
 
-* [Programación con Arduinoblocks](#Programación-con-Arduinoblocks)  
+* [Programación con Arduinoblocks](#programaci%C3%B3n-con-Arduinoblocks)  
 
-* [Conexión bluetooth](#Conexión-bluetooth)  
+* [Conexión bluetooth](#conexi%C3%B3n-bluetooth)  
 
-* [Aplicación Bluetooth Electronics](#Aplicación-Bluetooth-Electronics)  
+* [Aplicación Bluetooth Electronics](#aplicaci%C3%B3n-Bluetooth-Electronics)  
 
 
 ***
