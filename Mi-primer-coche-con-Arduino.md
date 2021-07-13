@@ -2,7 +2,7 @@ Siempre he querido implementar un coche controlado con Arduino, con las diferent
 
 En este caso, he construido (sí, es sencillo, pero es que es el primero) un coche controlado por bluetooth con cuatro direcciones de movimiento.  
 
-ÍNDICE DE CONTENIDO  
+# **ÍNDICE DE CONTENIDO**  
 
 
 * [El chasis 2WD](#el-chasis-2WD)  
