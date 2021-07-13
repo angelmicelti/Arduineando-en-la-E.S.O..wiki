@@ -2,7 +2,7 @@ Siempre he querido implementar un coche controlado con Arduino, con las diferent
 
 En este caso, he construido (sí, es sencillo, pero es que es el primero) un coche controlado por bluetooth con cuatro direcciones de movimiento.  
 
-# **ÍNDICE DE CONTENIDO**  
+## **ÍNDICE DE CONTENIDO**  
 
 
 * [El chasis 2WD](#el-chasis-2WD)  
@@ -22,7 +22,7 @@ En este caso, he construido (sí, es sencillo, pero es que es el primero) un coc
 
 
 
-# _**El chasis 2WD**_ 
+## _**El chasis 2WD**_ 
 
 Para este primer proyecto elegí un chasis de los más sencillos: dos motores con reductora como elementos motrices situados en la parte trasera del chasis, y una rueda loca situada en la parte delantera.  
 
@@ -43,7 +43,7 @@ La direccionalidad del coche la conseguimos mediante las combinación de las rue
 ---   
 
 
-# _**El driver L9110**_  
+## _**El driver L9110**_  
 Es bien sabido que un motor de corriente continua, dado su consumo de corriente, no puede conectarse directamente a la placa de Arduino. Necesita lo que conocemos como **driver**.
 Existen diferentes tipos de driver para motores D.C., dependiendo del consumo de corriente del motor.  
 
@@ -74,7 +74,7 @@ MOTOR | TERMINAL | COLOR DEL CABLE | PIN ARDUINO
 ---   
 
 
-# _**La placa Keyestudio UNO KS0172**_  
+## _**La placa Keyestudio UNO KS0172**_  
 
 La placa [Keyestudio UNO KS0172](https://wiki.keyestudio.com/Ks0172_keyestudio_UNO_with_Pin_Header_Interface)  se comporta exactamente igual que un Arduino UNO, pero tiene tres pines por cada entrada/salida: uno de alimentación, otro de masa, y otro de señal.  
 
@@ -88,7 +88,7 @@ Esto nos permite una conexión mucho más cómoda para determinados sensores y a
 ---   
 
 
-# _**Programación con Arduinoblocks**_   
+## _**Programación con Arduinoblocks**_   
 
 
 Podría hacer el programa en el IDE Arduino pero, existiendo esta herramienta maravillosa que es [Arduinoblocks](http://www.arduinoblocks.com),  ¿para qué nos vamos a quebrar la cabeza?  
@@ -109,7 +109,7 @@ _RUTINAS DE LOS MOTORES_
 ---   
 
 
-# _**Conexión bluetooth**_   
+## _**Conexión bluetooth**_   
 
 La conexión bluetooth la vamos a realizar mediante un transceptor del tipo HC-06.  
 
