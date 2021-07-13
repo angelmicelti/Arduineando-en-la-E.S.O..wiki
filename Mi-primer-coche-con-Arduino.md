@@ -90,6 +90,13 @@ La placa [Keyestudio UNO KS0172](https://wiki.keyestudio.com/Ks0172_keyestudio_U
 
 ![Placa Keyestudio KS0172](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/KS0172.jpg "Placa Keyestudio KS0172")  
 
+Podemos ver una imagen de detalle en la que se muestran las conexiones de los cables de los motores a esta placa:  
+
+![Conexión cables a Arduino](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/L9110UNO.jpg "Conexión de los cables al driver L9110")  
+
+Finalmente, otra imagen en la que se muestra la conexión de los cables procedentes del módulo bluetooth:  
+
+**TO-DO**
 
 
 Esto nos permite una conexión mucho más cómoda para determinados sensores y actuadores que vienen integrados en PCB con estos tres terminales.  
