@@ -127,7 +127,7 @@ Posteriormente, el otro extremo de cada cable lo llevo a la placa Keyestudio UNO
 
 ---   
 
-# _**Aplicación Bluetooth Electronics**_  
+## _**Aplicación Bluetooth Electronics**_  
 
 
 Aunque sería muy molón tener una aplicación específica para el control del coche, de momento me voy a apañar con la aplicación [Bluetooth Electronics](https://www.keuwl.com/apps/bluetoothelectronics/), disponible en el [**Play Store de Android**](https://play.google.com/store/apps/details?id=com.keuwl.arduinobluetooth).  
