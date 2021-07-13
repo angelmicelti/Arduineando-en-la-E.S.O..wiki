@@ -126,12 +126,12 @@ Podemos crear una tabla con todas las combinaciones que nos van a salir:
 
 PIN 12 | PIN 11 | MOVIMIENTO DEL MOTOR 1 | FUNCIÓN| PIN 10 | PIN 9 | MOVIMIENTO DEL MOTOR 2 | FUNCIÓN | ESTADO DEL COCHE
 :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-ON  | OFF | ATRÁS | M1Atrás | OFF | ON | ATRÁS | ATRÁS
-OFF | OFF | PARADO | OFF | OFF | PARADO | PARADO
-ON  | ON | PARADO | ON | ON | PARADO | PARADO
-OFF  | ON | ADELANTE | ON | OFF | ADELANTE | ADELANTE
-ON  | OFF | ATRÁS | ON | OFF | ADELANTE | DERECHA
-OFF  | ON | ADELANTE | OFF | ON | ATRÁS | IZQUIERDA  
+ON  | OFF | ATRÁS | M1Atras | OFF | ON | ATRÁS | M2Atras| ATRÁS
+OFF | OFF | PARADO | M1Parado | OFF | OFF | PARADO | M2Parado | PARADO
+ON  | ON | PARADO | M1Parado | ON | ON | PARADO | M2Parado | PARADO
+OFF  | ON | ADELANTE | M1Adelante | ON | OFF | ADELANTE | M2Adelante | ADELANTE
+ON  | OFF | ATRÁS | M1Atras | ON | OFF | ADELANTE | M2Adelante | DERECHA
+OFF  | ON | ADELANTE | M1Adelante | OFF | ON | ATRÁS | M2Atras | IZQUIERDA  
 
 
 ### _FUNCIONES DE MOVIMIENTO_  
