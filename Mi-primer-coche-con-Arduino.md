@@ -104,6 +104,16 @@ _FUNCIONES DE MOVIMIENTO_
 
 _RUTINAS DE LOS MOTORES_  
 ![Programa (3)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa3RutinasMotores.png "Rutinas para el movimiento de los motores")  
+
+Para programar estas rutinas de los motores, he tenido en cuenta que:
+- Los pines de control del motor 1 están conectados a los terminales 12 y 11 de Arduino.  
+- Los pines de control del motor 2 están conectados a los terminales 10 y 9 de Arduino.  
+
+Podemos crear una tabla con todas las combinaciones que nos van a salir:  
+
+PIN 12 | PIN 11 | MOTOR 1 | PIN 10 | PIN 9 | MOTOR 2 | ESTADO DEL COCHE
+:-: | :-: | :-: | :-: | :-: | :-: | :-: |
+ON  | OFF | ATRÁS | OFF | ON | ATRÁS |ATRÁS
   
 
 ---   
