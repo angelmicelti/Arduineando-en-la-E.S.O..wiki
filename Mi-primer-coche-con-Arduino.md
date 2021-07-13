@@ -74,7 +74,13 @@ MOTOR | TERMINAL | COLOR DEL CABLE | PIN ARDUINO
 1 | B-1 | Azul | D12
 1 | B-2 | Amarillo | D11
 2 | A-1 | Naranja | D10
-2 | A-2 | Marrón | D9
+2 | A-2 | Marrón | D9  
+
+Aquí dejo una imagen en detalle de la conexión de estos cables:  
+
+
+![Conexión cables a driver L9110](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/L9110Cables.jpg "Conexión de los cables al driver L9110")  
+
 ---   
 
 
