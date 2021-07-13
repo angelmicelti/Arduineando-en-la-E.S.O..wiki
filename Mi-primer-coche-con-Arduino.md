@@ -100,6 +100,18 @@ Podría hacer el programa en el IDE Arduino pero, existiendo esta herramienta ma
 Pues bien, el código que he creado se puede dividir en tres partes:  
 
 ### _CÓDIGO PRINCIPAL_  
+El código principal consta del bloque de inicialización y del bucle. En el bloque de inicialización declaro el módulo bluetooth, a una velocidad de 9600 baudios.  
+En el bucle nos preguntamos continuamente por los datos recibidos a través del puerto serie. Se pueden recibir hasta 5 caracteres diferentes, con el significado que aparece en la siguiente tabla:  
+
+CARÁCTER RECIBIDO | FUNCIÓN A LA QUE SE LLAMA
+:-: | :-:
+U | ADELANTE
+R | DERECHA
+D | ATRÁS
+L | IZQUIERDA
+S | STOP
+
+
 ![Programa (1)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa1Principal.png "Inicialización y bucle")  
 
 
