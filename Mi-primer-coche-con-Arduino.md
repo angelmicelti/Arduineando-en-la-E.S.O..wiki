@@ -163,7 +163,9 @@ ADELANTE | M1Adelante + M2Adelante | El coche se mueve hacia adelante
 DERECHA| M1Atras + M2Adelante | El coche rota hacia la derecha
 ATRAS | M1Atras + M2Atras | El coche se mueve hacia atrás
 IZQUIERDA | M1Adelante + M2Atras | El coche rota hacia la izquierda
-STOP | M1Parado + M2Parado | El coche se para
+STOP | M1Parado + M2Parado | El coche se para  
+
+Y aquí la imagen de cómo quedan estos bloques en Arduinoblocks:  
 
 ![Programa (2)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa2FuncionesMovimiento.png "Funciones para el movimiento del coche")  
 
