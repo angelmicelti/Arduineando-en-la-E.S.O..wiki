@@ -101,7 +101,7 @@ Pues bien, el código que he creado se puede dividir en tres partes:
 
 ### _CÓDIGO PRINCIPAL_  
 El código principal consta del bloque de inicialización y del bucle. En el bloque de inicialización declaro el módulo bluetooth, a una velocidad de 9600 baudios.  
-En el bucle nos preguntamos continuamente por los datos recibidos a través del puerto serie. Se pueden recibir hasta 5 caracteres diferentes, con el significado que aparece en la siguiente tabla:  
+En el bucle nos preguntamos continuamente por los datos recibidos a través del puerto serie. Se pueden recibir hasta 5 caracteres diferentes: U, R, D, L y S. Al recibir uno de estos caracteres, se llama a una función, según lo recogido en la siguiente tabla:  
 
 CARÁCTER RECIBIDO | FUNCIÓN A LA QUE SE LLAMA
 :-: | :-:
@@ -116,6 +116,10 @@ S | STOP
 
 
 ### _FUNCIONES DE MOVIMIENTO_  
+
+Para simplificar el código, me ha parecido interesante crear funciones con nombres iguales a la dirección en la que quiero el movimiento. Esto hace el movimiento y la programación más intuitivos.  
+
+
 ![Programa (2)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa2FuncionesMovimiento.png "Funciones para el movimiento del coche")  
 
 ### _RUTINAS DE LOS MOTORES_  
