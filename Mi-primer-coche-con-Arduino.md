@@ -14,8 +14,8 @@ En este caso, he construido (sí, es sencillo, pero es que es el primero) un coc
 * [Programación con Arduinoblocks](#programaci%C3%B3n-con-Arduinoblocks)  
 
     - [Código principal](#c%C3%B3digo-principal)  
-    - [Funciones de movimiento](#funciones-de-movimiento)  
     - [Rutinas de los motores](#rutinas-de-los-motores)
+    - [Funciones de movimiento](#funciones-de-movimiento)  
 
 * [Conexión bluetooth](#conexi%C3%B3n-bluetooth)  
 
@@ -115,13 +115,6 @@ S | STOP
 ![Programa (1)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa1Principal.png "Inicialización y bucle")  
 
 
-### _FUNCIONES DE MOVIMIENTO_  
-
-Para simplificar el código, me ha parecido interesante crear funciones con nombres iguales a la dirección en la que quiero el movimiento. Esto hace el movimiento y la programación más intuitivos.  
-
-
-![Programa (2)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa2FuncionesMovimiento.png "Funciones para el movimiento del coche")  
-
 ### _RUTINAS DE LOS MOTORES_  
 ![Programa (3)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa3RutinasMotores.png "Rutinas para el movimiento de los motores")  
 
@@ -131,14 +124,23 @@ Para programar estas rutinas de los motores, he tenido en cuenta que:
 
 Podemos crear una tabla con todas las combinaciones que nos van a salir:  
 
-PIN 12 | PIN 11 | MOTOR 1 | PIN 10 | PIN 9 | MOTOR 2 | ESTADO DEL COCHE
-:-: | :-: | :-: | :-: | :-: | :-: | :-: |
-ON  | OFF | ATRÁS | OFF | ON | ATRÁS | ATRÁS
+PIN 12 | PIN 11 | MOVIMIENTO DEL MOTOR 1 | FUNCIÓN| PIN 10 | PIN 9 | MOVIMIENTO DEL MOTOR 2 | FUNCIÓN | ESTADO DEL COCHE
+:-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+ON  | OFF | ATRÁS | M1Atrás | OFF | ON | ATRÁS | ATRÁS
 OFF | OFF | PARADO | OFF | OFF | PARADO | PARADO
 ON  | ON | PARADO | ON | ON | PARADO | PARADO
 OFF  | ON | ADELANTE | ON | OFF | ADELANTE | ADELANTE
 ON  | OFF | ATRÁS | ON | OFF | ADELANTE | DERECHA
 OFF  | ON | ADELANTE | OFF | ON | ATRÁS | IZQUIERDA  
+
+
+### _FUNCIONES DE MOVIMIENTO_  
+
+Para simplificar el código, me ha parecido interesante crear funciones con nombres iguales a la dirección en la que quiero el movimiento. Esto hace el movimiento y la programación más intuitivos.  
+
+
+![Programa (2)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa2FuncionesMovimiento.png "Funciones para el movimiento del coche")  
+
 
 ---   
 
