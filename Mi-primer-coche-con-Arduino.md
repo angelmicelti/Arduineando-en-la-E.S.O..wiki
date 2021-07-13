@@ -116,11 +116,10 @@ S | STOP
 
 
 ### _RUTINAS DE LOS MOTORES_  
-![Programa (3)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa3RutinasMotores.png "Rutinas para el movimiento de los motores")  
 
 Para programar estas rutinas de los motores, he tenido en cuenta que:
-- Los pines de control del motor 1 están conectados a los terminales 12 y 11 de Arduino.  
-- Los pines de control del motor 2 están conectados a los terminales 10 y 9 de Arduino.  
+- Los pines de control del motor 1 procedentes del driver L9110 están conectados a los terminales 12 y 11 de Arduino.  
+- Los pines de control del motor 2 procedentes del driver L9110 están conectados a los terminales 10 y 9 de Arduino.  
 
 Podemos crear una tabla con todas las combinaciones que nos van a salir:  
 
@@ -133,10 +132,18 @@ OFF  | ON | ADELANTE | M1Adelante | ON | OFF | ADELANTE | M2Adelante | ADELANTE
 ON  | OFF | ATRÁS | M1Atras | ON | OFF | ADELANTE | M2Adelante | DERECHA
 OFF  | ON | ADELANTE | M1Adelante | OFF | ON | ATRÁS | M2Atras | IZQUIERDA  
 
+Con esto, los bloques de programación de estas rutinas quedan así:  
+
+![Programa (3)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa3RutinasMotores.png "Rutinas para el movimiento de los motores")  
+
+
 
 ### _FUNCIONES DE MOVIMIENTO_  
 
 Para simplificar el código, me ha parecido interesante crear funciones con nombres iguales a la dirección en la que quiero el movimiento. Esto hace el movimiento y la programación más intuitivos.  
+
+Recojo la idea en esta tabla:  
+
 
 
 ![Programa (2)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa2FuncionesMovimiento.png "Funciones para el movimiento del coche")  
