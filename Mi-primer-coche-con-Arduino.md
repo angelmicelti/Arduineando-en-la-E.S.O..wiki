@@ -111,7 +111,7 @@ _RUTINAS DE LOS MOTORES_
 
 ## _**Conexión bluetooth**_   
 
-La conexión bluetooth la vamos a realizar mediante un transceptor del tipo HC-06.  
+La conexión bluetooth la vamos a realizar mediante un transceptor del tipo HC-06 como el que ves en la siguiente imagen:  
 
 [![Transceptor bluetooth HC-06](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/hc06.jpg "Transceptor bluetooth HC-06")](http://wiki.sunfounder.cc/index.php?title=Bluetooth_Transceiver_Module_HC-06)  
 
