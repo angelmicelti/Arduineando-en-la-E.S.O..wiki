@@ -129,8 +129,12 @@ Podemos crear una tabla con todas las combinaciones que nos van a salir:
 
 PIN 12 | PIN 11 | MOTOR 1 | PIN 10 | PIN 9 | MOTOR 2 | ESTADO DEL COCHE
 :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-ON  | OFF | ATRÁS | OFF | ON | ATRÁS |ATRÁS
-  
+ON  | OFF | ATRÁS | OFF | ON | ATRÁS | ATRÁS
+OFF | OFF | PARADO | OFF | OFF | PARADO | PARADO
+ON  | ON | PARADO | ON | ON | PARADO | PARADO
+OFF  | ON | ADELANTE | ON | OFF | ADELANTE | ADELANTE
+ON  | OFF | ATRÁS | ON | OFF | ADELANTE | DERECHA
+OFF  | ON | ADELANTE | OFF | ON | ATRÁS | IZQUIERDA  
 
 ---   
 
