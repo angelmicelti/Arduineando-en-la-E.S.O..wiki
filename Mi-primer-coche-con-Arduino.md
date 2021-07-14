@@ -28,7 +28,7 @@ En este caso, he construido (sí, es sencillo, pero es que es el primero) un coc
 
 ## _**El chasis 2WD**_ 
 
-->Para este primer proyecto elegí un chasis de los más sencillos: **dos motores con reductora** como elementos motrices situados en la parte trasera del chasis, y una **rueda loca situada** en la parte delantera.<-  
+-> Para este primer proyecto elegí un chasis de los más sencillos: **dos motores con reductora** como elementos motrices situados en la parte trasera del chasis, y una **rueda loca situada** en la parte delantera. <-  
 
 ![Chasis 2WD](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Chasis2WD.png "Chasis 2WD")  
 
