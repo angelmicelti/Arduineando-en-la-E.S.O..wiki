@@ -92,11 +92,13 @@ Esto nos permite una conexión mucho más cómoda para determinados sensores y a
 
 ![Placa Keyestudio KS0172](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/KS0172.jpg "Placa Keyestudio KS0172")  
 
-Podemos ver una imagen de detalle en la que se muestran las conexiones de los cables de los motores a esta placa:  
+Podemos ver una imagen de detalle en la que se muestran las conexiones de los cables de los motores (procedentes del driver L9110) a esta placa:  
 
 ![Conexión cables a Arduino](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/L9110UNO.jpg "Conexión de los cables al driver L9110")  
 
-Finalmente, otra imagen en la que se muestra la conexión de los cables procedentes del módulo bluetooth:  
+La alimentación del driver la he tomado de los pines de alimentación del pin D13.
+
+Finalmente, otra imagen en la que se muestra la conexión de los cables procedentes del módulo bluetooth. He aprovechado para conectar la alimentación del módulo en los pines de alimentación del pin D1:  
 
 ![Conexión de los cables procedentes del módulo HC-06](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/BTCablesUNO.jpg "Conexión de los cables procedentes del módulo HC-06")  
 
