@@ -28,7 +28,7 @@ En este caso, he construido (sí, es sencillo, pero es que es el primero) un coc
 
 ## _**El chasis 2WD**_ 
 
-Para este primer proyecto elegí un chasis de los más sencillos: dos motores con reductora como elementos motrices situados en la parte trasera del chasis, y una rueda loca situada en la parte delantera.  
+Para este primer proyecto elegí un chasis de los más sencillos: **dos motores con reductora** como elementos motrices situados en la parte trasera del chasis, y una **rueda loca situada** en la parte delantera.  
 
 ![Chasis 2WD](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Chasis2WD.png "Chasis 2WD")  
 
@@ -37,13 +37,13 @@ En el siguiente esquema indicamos el nombre de los motores:
 ![Planta del coche](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/CochePlanta.png "Motores del coche")  
 
 
-La direccionalidad del coche la conseguimos mediante las combinación de las ruedas motrices, según está tabla:
+La orientación del coche la conseguimos mediante las combinación de las ruedas motrices, según está tabla:
 | MOTOR 1 | MOTOR 2 | MOVIMIENTO DEL COCHE|
   | :-: | :-: | :-: |
-|Adelante|Adelante| Movimiento **adelante**|
-|Adelante|Atrás| Giro a **izquierda**|
-|Atrás|Adelante| Giro a **derecha**|
-|Atrás|Atrás| Movimiento **atrás**|
+| Adelante | Adelante | Movimiento **adelante**|
+| Adelante | Atrás | Giro a **izquierda**|
+| Atrás | Adelante | Giro a **derecha**|
+| Atrás | Atrás | Movimiento **atrás**|
 ---   
 
 
@@ -96,7 +96,7 @@ Podemos ver una imagen de detalle en la que se muestran las conexiones de los ca
 
 Finalmente, otra imagen en la que se muestra la conexión de los cables procedentes del módulo bluetooth:  
 
-**TO-DO**
+![Conexión de los cables procedentes del módulo HC-06](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/BTCablesUNO.jpg "Conexión de los cables procedentes del módulo HC-06")  
 
 
 Esto nos permite una conexión mucho más cómoda para determinados sensores y actuadores que vienen integrados en PCB con estos tres terminales.  
