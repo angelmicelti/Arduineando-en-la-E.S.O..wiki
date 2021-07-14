@@ -188,14 +188,14 @@ Posteriormente, el otro extremo de cada cable lo llevo a la placa Keyestudio UNO
 
 ![Conexión de cables a la placa Arduino UNO](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/ConexionUNO.jpg "Conexión de cables a la placa Arduino UNO")  
 
-**OJO**: es fundamental que cuando cargue el programa a la placa desconecte los pines D0 y D1, para dejar libre el puerto serie. Una vez cargado el programa, los volvemos a conectar.
+**OJO**: es fundamental que cuando cargue el programa a la placa desconecte los pines D0 y D1, para dejar libre el puerto serie. Una vez cargado el programa, los vuelvo a conectar.
 
 ---   
 
 ## _**Aplicación Bluetooth Electronics**_  
 
 
-Aunque sería muy molón tener una aplicación específica para el control del coche, de momento me voy a apañar con la aplicación [Bluetooth Electronics](https://www.keuwl.com/apps/bluetoothelectronics/), disponible en el [**Play Store de Android**](https://play.google.com/store/apps/details?id=com.keuwl.arduinobluetooth).  
+Aunque sería muy molón tener una aplicación específica para el control del coche (lo dejamos para más adelante, con [AppInventor](http://http://ai2.appinventor.mit.edu/), de momento me voy a apañar con la aplicación [Bluetooth Electronics](https://www.keuwl.com/apps/bluetoothelectronics/), disponible en el [**Play Store de Android**](https://play.google.com/store/apps/details?id=com.keuwl.arduinobluetooth).  
 
 [![Aplicación Bluetooth Electronics para Android](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/BluetoothElectronics.jpg "Aplicación Bluetooth Electronics para Android")](https://www.keuwl.com/apps/bluetoothelectronics/)  
 
