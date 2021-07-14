@@ -32,12 +32,12 @@ Para este primer proyecto elegí un chasis de los más sencillos: **dos motores 
 
 ![Chasis 2WD](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Chasis2WD.png "Chasis 2WD")  
 
-En el siguiente esquema indicamos el nombre de los motores:  
+En el siguiente esquema indico el nombre de los motores:  
 
 ![Planta del coche](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/CochePlanta.png "Motores del coche")  
 
 
-La orientación del coche la conseguimos mediante las combinación de las ruedas motrices, según está tabla:
+La orientación del coche la consigo mediante las combinación de las ruedas motrices, según está tabla:
 | MOTOR 1 | MOTOR 2 | MOVIMIENTO DEL COCHE|
   | :-: | :-: | :-: |
 | Adelante | Adelante | Movimiento **adelante**|
@@ -137,7 +137,7 @@ Para programar estas rutinas de los motores, he tenido en cuenta que:
 - Los pines de control del motor 1 procedentes del driver L9110 están conectados a los terminales 12 y 11 de Arduino.  
 - Los pines de control del motor 2 procedentes del driver L9110 están conectados a los terminales 10 y 9 de Arduino.  
 
-Podemos crear una tabla con todas las combinaciones que nos van a salir:  
+Aquí pongo una tabla con todas las combinaciones que nos van a salir:  
 
 PIN 12 | PIN 11 | MOVIMIENTO DEL MOTOR 1 | FUNCIÓN| PIN 10 | PIN 9 | MOVIMIENTO DEL MOTOR 2 | FUNCIÓN | ESTADO DEL COCHE
 :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -178,7 +178,7 @@ Y aquí la imagen de cómo quedan estos bloques en Arduinoblocks:
 
 ## _**Conexión bluetooth**_   
 
-La conexión bluetooth la vamos a realizar mediante un transceptor del tipo HC-06 como el que ves en la siguiente imagen:  
+La conexión bluetooth la voy a realizar mediante un transceptor del tipo HC-06 como el que ves en la siguiente imagen:  
 
 [![Transceptor bluetooth HC-06](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/hc06.jpg "Transceptor bluetooth HC-06")](http://wiki.sunfounder.cc/index.php?title=Bluetooth_Transceiver_Module_HC-06)  
 
@@ -197,7 +197,7 @@ Posteriormente, el otro extremo de cada cable lo llevo a la placa Keyestudio UNO
 ## _**Aplicación Bluetooth Electronics**_  
 
 
-Aunque sería muy molón tener una aplicación específica para el control del coche (lo dejamos para más adelante, con [AppInventor](http://http://ai2.appinventor.mit.edu/), de momento me voy a apañar con la aplicación [Bluetooth Electronics](https://www.keuwl.com/apps/bluetoothelectronics/), disponible en el [**Play Store de Android**](https://play.google.com/store/apps/details?id=com.keuwl.arduinobluetooth).  
+Aunque sería muy molón tener una aplicación específica para el control del coche (lo dejo para más adelante, con [AppInventor](http://http://ai2.appinventor.mit.edu/), de momento me voy a apañar con la aplicación [Bluetooth Electronics](https://www.keuwl.com/apps/bluetoothelectronics/), disponible en el [**Play Store de Android**](https://play.google.com/store/apps/details?id=com.keuwl.arduinobluetooth).  
 
 [![Aplicación Bluetooth Electronics para Android](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/BluetoothElectronics.jpg "Aplicación Bluetooth Electronics para Android")](https://www.keuwl.com/apps/bluetoothelectronics/)  
 
