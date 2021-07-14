@@ -123,7 +123,9 @@ U | ADELANTE
 R | DERECHA
 D | ATRÁS
 L | IZQUIERDA
-S | STOP
+S | STOP  
+
+Estas funciones las detallo algo [más adelante](#funciones-de-movimiento).
 
 
 ![Programa (1)](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Programa1Principal.png "Inicialización y bucle")  
