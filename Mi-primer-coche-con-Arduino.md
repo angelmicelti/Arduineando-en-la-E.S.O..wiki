@@ -96,7 +96,7 @@ Podemos ver una imagen de detalle en la que se muestran las conexiones de los ca
 
 ![Conexión cables a Arduino](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/L9110UNO.jpg "Conexión de los cables al driver L9110")  
 
-La alimentación del driver la he tomado de los pines de alimentación del pin D13.
+La alimentación del driver la he tomado de los terminales de alimentación del pin D13.
 
 Finalmente, otra imagen en la que se muestra la conexión de los cables procedentes del módulo bluetooth. He aprovechado para conectar la alimentación del módulo en los pines de alimentación del pin D1:  
 
