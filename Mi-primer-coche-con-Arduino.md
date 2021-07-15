@@ -28,7 +28,7 @@ En este caso, he construido (sí, es sencillo, pero es que es el primero) un coc
 
 ## _**El chasis 2WD**_ 
 
--> Para este primer proyecto elegí un chasis de los más sencillos: **dos motores con reductora** como elementos motrices situados en la parte trasera del chasis, y una **rueda loca situada** en la parte delantera. <-  
+Para este primer proyecto elegí un chasis de los más sencillos: **dos motores con reductora** como elementos motrices situados en la parte trasera del chasis, y una **rueda loca situada** en la parte delantera.    
 
 ![Chasis 2WD](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/Chasis2WD.png "Chasis 2WD")  
 
@@ -37,7 +37,7 @@ En el siguiente esquema indico el nombre de los motores:
 ![Planta del coche](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/CochePlanta.png "Motores del coche")  
 
 
-La orientación del coche la consigo mediante las combinación de las ruedas motrices, según está tabla:
+La orientación del coche la consigo mediante las combinación de las ruedas motrices, según lo que se indica en esta tabla:
 | MOTOR 1 | MOTOR 2 | MOVIMIENTO DEL COCHE|
   | :-: | :-: | :-: |
 | Adelante | Adelante | Movimiento **adelante**|
@@ -52,6 +52,10 @@ Es bien sabido que un motor de corriente continua, dado su consumo de corriente,
 Existen diferentes tipos de driver para motores D.C., dependiendo del consumo de corriente del motor.  
 
 El **circuito integrado (chip) L293D** nos permite controlar dos motores D.C., aunque necesita de una placa protoboard y de realizar un cableado que siempre nos puede fallar (al menos, eso dicta la experiencia).  
+
+Recientemente he adquirido en aliexpress un PCB en el que el driver viene ya montado y solo tenemos que cablear directamente a Arduino. Aquí os dejo una imagen del mismo, así como un enlace por si queréis haceros con él.
+
+To-DO imagen del driver que he comprado
 
 ![Driver L293D](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./blob/master/wiki/CocheBT/L293D.jpg "Chip L293D")  
 
