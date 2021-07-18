@@ -214,7 +214,7 @@ Para controlar el coche he creado el siguiente panel:
 
 Los botones con flechas sirven para mover el vehículo en la dirección indicada por la flecha. El botón que contiene un aspa sirve para detener el movimiento.  
 
-[Aquí](https://raw.githubusercontent.com/angelmicelti/Arduineando-en-la-E.S.O./master/wiki/CocheBT/ControlBluetoothCoche.kwl] se puede descargar este panel de control.  
+[Aquí](https://raw.githubusercontent.com/angelmicelti/Arduineando-en-la-E.S.O./master/wiki/CocheBT/ControlBluetoothCoche.kwl) se puede descargar este panel de control.  
 
 
 La interacción con el programa de Arduino es muy sencilla: cada botón envía, por el puerto serie, un carácter al ser pulsado, según la tabla siguiente:  
