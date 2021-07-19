@@ -113,7 +113,7 @@ Finalmente, otra imagen en la que se muestra la conexión de los cables proceden
 ## _**Programación con Arduinoblocks**_   
 
 
-Podría hacer el programa en el IDE Arduino pero, existiendo esta herramienta maravillosa que es [Arduinoblocks](http://www.arduinoblocks.com),  ¿para qué nos vamos a quebrar la cabeza?  
+Podría hacer el programa en el IDE de Arduino pero, existiendo esta herramienta maravillosa que es [Arduinoblocks](http://www.arduinoblocks.com),  ¿para qué nos vamos a quebrar la cabeza? ¡Gracias, Juanjo!  
 
 Pues bien, el código que he creado se puede dividir en tres partes:  
 
