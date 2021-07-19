@@ -137,7 +137,7 @@ Estas funciones las detallo algo [más adelante](#funciones-de-movimiento).
 
 ### _RUTINAS DE LOS MOTORES_  
 
-Para programar estas rutinas de los motores, he tenido en cuenta que:
+Para programar estas rutinas de los motores, que no son sino funciones, he tenido en cuenta que:
 - Los pines de control del motor 1 procedentes del driver L9110 están conectados a los terminales 12 y 11 de Arduino.  
 - Los pines de control del motor 2 procedentes del driver L9110 están conectados a los terminales 10 y 9 de Arduino.  
 
