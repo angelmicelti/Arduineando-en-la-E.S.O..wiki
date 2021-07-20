@@ -1,6 +1,6 @@
 Siempre he querido implementar un coche controlado con Arduino, con las diferentes posibilidades que éste plantea.  
 
-En este caso, he construido (sí, es sencillo, pero es que es el primero) un coche controlado por bluetooth con cuatro direcciones de movimiento.  
+En este caso, he construido (sí, es sencillo, pero es que es el primero) un **coche controlado por bluetooth** con cuatro direcciones de movimiento.  
 
 ## **ÍNDICE DE CONTENIDO**  
 
