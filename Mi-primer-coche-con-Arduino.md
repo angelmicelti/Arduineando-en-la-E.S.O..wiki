@@ -17,7 +17,7 @@ En este caso, he construido (sí, es sencillo, pero es que es el primero) un coc
 
 * [Programación con Arduinoblocks](#programaci%C3%B3n-con-Arduinoblocks)  
 
-    - [Código principal](#c%C3%93digo-principal)  
+    - [Código principal](#c%C3%B3digo-principal)  
     - [Rutinas de los motores](#rutinas-de-los-motores)
     - [Funciones de movimiento](#funciones-de-movimiento)  
 
