@@ -118,7 +118,9 @@ Podría hacer el programa en el IDE de Arduino pero, existiendo esta herramienta
 Pues bien, el código que he creado se puede dividir en tres partes:  
 
 ### _CODIGO PRINCIPAL_  
-El código principal consta del bloque de inicialización y del bucle. En el bloque de inicialización declaro el módulo bluetooth, a una velocidad de 9600 baudios.  
+El código principal, como todo programa de Arduino, consta del **bloque de inicialización** (que se ejecuta al comienzo del programa) y del **bucle** (que se repite indefinidamente). En el bloque de inicialización declaro el módulo bluetooth, a una velocidad de 9600 baudios.  
+
+
 En el bucle nos preguntamos continuamente por los datos recibidos a través del puerto serie. Se pueden recibir hasta 5 caracteres diferentes: U, R, D, L y S. Al recibir uno de estos caracteres, se llama a una función, según lo recogido en la siguiente tabla:  
 
 CARÁCTER RECIBIDO | FUNCIÓN A LA QUE SE LLAMA
