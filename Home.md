@@ -19,6 +19,7 @@
 * ### [Sensor de temperatura DS18B20](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/Sensor-de-temperatura-DS18B20)
 
 * ### [Mi primer coche con Arduino](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/Mi-primer-coche-con-Arduino)
+* ### [Mi segundo coche: control por voz](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/Mi-segundo-coche:-control-por-voz)
 
 ## Varios
 * ### [El bus I2C](https://github.com/angelmicelti/Arduineando-en-la-E.S.O./wiki/Bus-I2C)
