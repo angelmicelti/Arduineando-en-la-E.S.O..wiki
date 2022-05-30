@@ -23,7 +23,7 @@ He descubierto unos teclados analógicos que permiten obtener, con una sola plac
 
 ## [Teclado analógico Keyestudio AD Key](#Contenido) 
 Este teclado posee 5 botones, y son cinco las salidas que nos ofrece, dado que sólo se ofrece salida cuando se pulsa un único botón (curiosamente, **aunque hay más botones, tenemos menos salidas**).
-Podemos encontrar este teclado en [este enlace](https://www.keyestudio.com/keyestudio-ad-key-button-module-for-arduino-p0589.html).
+Podemos encontrar este teclado en [este enlace](https://wiki.keyestudio.com/KS0466_Keyestudio_AD_KEY_Button_Module(Black_and_Eco-friendly)).
 
 He realizado este montaje:
 
